@@ -1,0 +1,23 @@
+{
+  "project": "AI Commerce OS",
+  "version": "0.2.0",
+  "phase": "business-validation",
+  "north_star": "valid_experiments",
+  "goal_30_days": "first_cross_border_order",
+  "principles": [
+    "business_first",
+    "manual_then_sop_then_agent",
+    "single_platform_single_category",
+    "compliance_first",
+    "evidence_driven"
+  ],
+  "proposed_launch_stack": {
+    "market": "US",
+    "platform": "eBay.com",
+    "seller_type": "personal",
+    "payout": "Payoneer",
+    "pod": "Printful",
+    "category": "unisex_tshirt",
+    "status": "pending_account_validation"
+  }
+}
