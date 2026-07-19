@@ -62,6 +62,17 @@ Learn
 
 每个环节必须有明确输入、输出和验收标准。
 
+## 真实实践内容系统
+
+项目使用“经营证据 → 周复盘 → 单一母稿 → 多平台分发包 → 反馈回流”的方式，持续记录“Human 3.0 + 一人公司的商业实践”。
+
+- 公开内容只使用已脱敏、可追溯的业务证据。
+- 公众号和知乎共用一份正式长文源，小红书单独维护 8 页图文卡片脚本。
+- AI 可辅助整理和适配，发布前必须经人工核验和批准。
+- 内容系统不代替第一单目标，每周投入限制为 3–5 小时。
+
+入口：[`content/README.md`](content/README.md)
+
 ## 仓库结构
 
 ```text
@@ -81,6 +92,11 @@ ai-commerce-os/
 │   ├── 07-first-order-sop.md
 │   ├── 08-platform-research-2026-07.md
 │   └── 09-teepublic-ai-business-playbook.md
+├── content/
+│   ├── README.md
+│   ├── series-plan.md
+│   ├── journal/
+│   └── topics/
 ├── knowledge/
 │   └── README.md
 ├── loops/
@@ -89,7 +105,10 @@ ai-commerce-os/
 │   └── opportunity-scout.md
 ├── templates/
 │   ├── experiment-card.md
-│   └── product-opportunity-card.md
+│   ├── product-opportunity-card.md
+│   ├── weekly-practice-review.md
+│   ├── content-source.md
+│   └── content-publish-pack.md
 └── assets/
     └── .gitkeep
 ```
