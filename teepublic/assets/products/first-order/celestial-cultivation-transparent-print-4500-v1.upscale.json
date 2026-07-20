@@ -1,0 +1,50 @@
+{
+  "source": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/first-order/celestial-cultivation-transparent-v1.png",
+  "output": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/first-order/celestial-cultivation-transparent-print-4500-v1.png",
+  "engine": "identity",
+  "source_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      1254,
+      1254
+    ],
+    "has_alpha": true,
+    "dpi": [
+      0,
+      0
+    ],
+    "has_icc_profile": false
+  },
+  "output_size": [
+    4500,
+    4500
+  ],
+  "requested_dpi": 300,
+  "intended_print_width_in": 15.0,
+  "source_effective_dpi": 83.6,
+  "source_detail_warning": true,
+  "technical_pass": true,
+  "fidelity_pass": true,
+  "metrics": {
+    "source_alpha_bbox_normalized": [
+      0.043859649122807015,
+      0.03189792663476874,
+      0.9553429027113237,
+      0.9513556618819776
+    ],
+    "candidate_alpha_bbox_normalized": [
+      0.04377777777777778,
+      0.03,
+      0.9555555555555556,
+      0.9528888888888889
+    ],
+    "bbox_max_delta": 0.0018979266347687387,
+    "alpha_roundtrip_mae": 0.4072365559396534,
+    "black_composite_roundtrip_mae": 0.8357949935008611,
+    "white_composite_roundtrip_mae": 0.7423049007662454,
+    "black_composite_ahash_distance": 0,
+    "white_composite_ahash_distance": 0
+  },
+  "status": "PASS_WITH_WARNING"
+}

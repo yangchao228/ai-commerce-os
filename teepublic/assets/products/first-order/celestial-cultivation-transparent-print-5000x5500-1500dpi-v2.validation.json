@@ -1,0 +1,86 @@
+{
+  "source": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/first-order/celestial-cultivation-transparent-print-4500-v1.png",
+  "candidate": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/first-order/celestial-cultivation-transparent-print-5000x5500-1500dpi-v2.png",
+  "source_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      4500,
+      4500
+    ],
+    "has_alpha": true,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "has_icc_profile": true
+  },
+  "candidate_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      5000,
+      5500
+    ],
+    "has_alpha": true,
+    "dpi": [
+      1499.9969999999998,
+      1499.9969999999998
+    ],
+    "has_icc_profile": true
+  },
+  "required_pixel_size": [
+    5000,
+    5500
+  ],
+  "requested_dpi": 1500,
+  "dpi_metadata_pass": true,
+  "transparent_corners": true,
+  "transparent_padding_alpha_extrema": {
+    "top": [
+      0,
+      0
+    ],
+    "bottom": [
+      0,
+      0
+    ]
+  },
+  "candidate_alpha_bbox_normalized_full_canvas": [
+    0.0438,
+    0.07272727272727272,
+    0.9556,
+    0.9118181818181819
+  ],
+  "fidelity_comparison_region": [
+    0,
+    250,
+    5000,
+    5250
+  ],
+  "technical_pass": true,
+  "fidelity_pass": true,
+  "manual_preview_pass": true,
+  "metrics": {
+    "source_alpha_bbox_normalized": [
+      0.04377777777777778,
+      0.03,
+      0.9555555555555556,
+      0.9528888888888889
+    ],
+    "candidate_alpha_bbox_normalized": [
+      0.0438,
+      0.03,
+      0.9556,
+      0.953
+    ],
+    "bbox_max_delta": 0.00011111111111106187,
+    "alpha_roundtrip_mae": 0.0222601975308642,
+    "black_composite_roundtrip_mae": 0.07801779423868312,
+    "white_composite_roundtrip_mae": 0.08290074074074073,
+    "black_composite_ahash_distance": 0,
+    "white_composite_ahash_distance": 0
+  },
+  "status": "PASS_WITH_WARNING",
+  "warning": "The source file was already enlarged; 1500 DPI is metadata and does not add visual detail."
+}

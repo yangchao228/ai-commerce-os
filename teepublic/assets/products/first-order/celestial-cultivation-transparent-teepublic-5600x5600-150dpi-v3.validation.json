@@ -1,0 +1,98 @@
+{
+  "source": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/first-order/celestial-cultivation-transparent-v1.png",
+  "candidate": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/first-order/celestial-cultivation-transparent-teepublic-5600x5600-150dpi-v3.png",
+  "engine": "identity",
+  "resize_method": "crop outer transparent bounds, then premultiplied-alpha Lanczos",
+  "source_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      1254,
+      1254
+    ],
+    "has_alpha": true,
+    "dpi": [
+      0,
+      0
+    ],
+    "has_icc_profile": false
+  },
+  "source_alpha_bbox": [
+    55,
+    40,
+    1198,
+    1193
+  ],
+  "source_visible_size": [
+    1143,
+    1153
+  ],
+  "candidate_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      5600,
+      5600
+    ],
+    "has_alpha": true,
+    "dpi": [
+      150.01239999999999,
+      150.01239999999999
+    ],
+    "has_icc_profile": true
+  },
+  "candidate_canvas_size": [
+    5600,
+    5600
+  ],
+  "candidate_alpha_bbox": [
+    24,
+    0,
+    5575,
+    5600
+  ],
+  "candidate_visible_size_excluding_outer_transparency": [
+    5551,
+    5600
+  ],
+  "artwork_offset": [
+    24,
+    0
+  ],
+  "teepublic_requirement_from_user_screenshot": {
+    "minimum_visible_width_px": 5000,
+    "minimum_visible_height_px": 5500,
+    "minimum_dpi": 150,
+    "outer_transparent_pixels_excluded": true
+  },
+  "platform_dimension_pass": true,
+  "dpi_metadata_pass": true,
+  "transparent_corners": true,
+  "technical_pass": true,
+  "fidelity_pass": true,
+  "manual_preview_pass": true,
+  "source_effective_dpi_at_embedded_print_width": 30.88632678796613,
+  "source_detail_warning": true,
+  "metrics": {
+    "source_alpha_bbox_normalized": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "candidate_alpha_bbox_normalized": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "bbox_max_delta": 0.0,
+    "alpha_roundtrip_mae": 0.4858829983632792,
+    "black_composite_roundtrip_mae": 0.9954133371374256,
+    "white_composite_roundtrip_mae": 0.8840310832785104,
+    "black_composite_ahash_distance": 1,
+    "white_composite_ahash_distance": 0
+  },
+  "status": "PASS_WITH_WARNING",
+  "warning": "Deterministic enlargement does not create new source detail."
+}

@@ -1,0 +1,68 @@
+{
+  "source": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/first-order/celestial-cultivation-transparent-print-4500-v1.png",
+  "output": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/first-order/celestial-cultivation-transparent-print-5000x5500-1500dpi-v2.png",
+  "engine": "identity",
+  "resize_method": "premultiplied-alpha Lanczos",
+  "source_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      4500,
+      4500
+    ],
+    "has_alpha": true,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "has_icc_profile": true
+  },
+  "output_size": [
+    5000,
+    5500
+  ],
+  "artwork_size": [
+    5000,
+    5000
+  ],
+  "artwork_offset": [
+    0,
+    250
+  ],
+  "transparent_padding_px": {
+    "top": 250,
+    "right": 0,
+    "bottom": 250,
+    "left": 0
+  },
+  "requested_dpi": 1500,
+  "embedded_dpi": [
+    1499.9969999999998,
+    1499.9969999999998
+  ],
+  "icc_profile": "sRGB",
+  "detail_note": "Deterministic interpolation preserves geometry and transparency but does not create new source detail.",
+  "technical_pass": true,
+  "fidelity_pass": true,
+  "metrics": {
+    "source_alpha_bbox_normalized": [
+      0.04377777777777778,
+      0.03,
+      0.9555555555555556,
+      0.9528888888888889
+    ],
+    "candidate_alpha_bbox_normalized": [
+      0.0438,
+      0.03,
+      0.9556,
+      0.953
+    ],
+    "bbox_max_delta": 0.00011111111111106187,
+    "alpha_roundtrip_mae": 0.0222601975308642,
+    "black_composite_roundtrip_mae": 0.07801779423868312,
+    "white_composite_roundtrip_mae": 0.08290074074074073,
+    "black_composite_ahash_distance": 0,
+    "white_composite_ahash_distance": 0
+  },
+  "status": "PASS_WITH_WARNING"
+}

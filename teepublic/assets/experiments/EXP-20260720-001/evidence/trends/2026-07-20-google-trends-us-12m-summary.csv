@@ -1,0 +1,6 @@
+term,weeks,average,min,max,first_8_weeks_avg,last_8_weeks_avg,delta,related_queries_observation,decision_use
+xianxia,53,1.6,1,2,1.4,1.9,0.5,"Rising queries are dominated by titles such as Where Winds Meet and Renegade Immortal","Use only as a small but improving niche signal; exclude title and franchise terms"
+celestial aesthetic,53,0.1,0,1,0.0,0.2,0.2,"Google Trends reported insufficient related-query data","Use as an art direction, not as proof of buyer demand"
+dark fantasy,53,13.9,10,19,12.5,15.1,2.6,"Dark fantasy visuals was the leading rising generic query; several others were Minecraft or media related","Demand is improving, but TeePublic competition is too high for a generic design"
+fantasy books,53,19.9,16,25,18.6,18.6,0.0,"Rising queries included best fantasy books of 2025; some results were individual book titles","Stable parent-market proxy for reader-identity concepts"
+alchemy,53,82.5,52,100,77.2,67.4,-9.9,"Rising queries were dominated by game codes, guides, and individual titles","High broad volume is semantically contaminated and cannot validate an alchemy apparel concept"
