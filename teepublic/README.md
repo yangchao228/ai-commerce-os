@@ -7,7 +7,7 @@ TeePublic 是 AI Commerce OS 的设计需求验证辅链路。平台负责商城
 - 角色：辅实验，不替代 eBay + CJdropshipping 中国履约主实验。
 - 状态：执行中。
 - 已完成：首件原创东方幻想 T 恤已发布，Payoneer 已激活。
-- 待验证：账户仍为 `Pending`，首批 10 个设计、站内搜索资格和真实需求信号仍需继续观察。
+- 待验证：账户仍为 `Pending`，首批 10 个设计、站内搜索资格和真实需求信号仍需继续观察；第二款 TP-D02 当前候选未通过视觉与技术 Gate，尚未形成可上传文件。
 
 当前状态以根目录 [`docs/04-experiment-log.md`](../docs/04-experiment-log.md) 中的 `EXP-20260720-001` 为准。
 

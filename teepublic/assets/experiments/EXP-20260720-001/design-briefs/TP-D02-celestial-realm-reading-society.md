@@ -80,7 +80,7 @@
 - 自动纠错约定：任一视觉项失败时，在同一轮内部调整或重新生成，只返回首个视觉合格版本
 - 透明背景降级：优先原生 Alpha；不支持时只允许纯 `#FF00FF` 单色背景并在图片外报告 `ALPHA_MODE: FALLBACK_MAGENTA`
 - 技术验证边界：ChatGPT 只报告视觉结果；下载后仍由本地检查 Alpha、透明角、ICC、DPI、尺寸和 fidelity
-- 自检结果记录：Pending；等待 v3 生成结果
+- 自检结果记录：built-in `image_gen` 洋红底候选 v2 已生成，但因门框分叉、星点数量、背景均匀性和边缘残色未通过；见 [`../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md`](../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md)
 
 ## 跨平台复用
 
@@ -105,8 +105,8 @@
 - [ ] 商品尺寸、位置、默认颜色和裁切已检查
 - [ ] 不适配的商品已经关闭
 
-- AI QA：REVISE；视觉 Conditional Pass，技术 Reject
+- AI QA：REVISE；v1 与 built-in v2 均为视觉/技术 Reject
 - 人工视觉审核：Pending
 - 人工合规审核：Pending
 - 最终发布批准：Pending
-- 证据路径：[`../evidence/qa/TP-D02-chatgpt-v1-qa.md`](../evidence/qa/TP-D02-chatgpt-v1-qa.md)
+- 证据路径：[`../evidence/qa/TP-D02-chatgpt-v1-qa.md`](../evidence/qa/TP-D02-chatgpt-v1-qa.md)；[`../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md`](../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md)
