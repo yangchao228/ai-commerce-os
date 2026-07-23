@@ -1,9 +1,24 @@
-# 平台调研与首发方案（2026-07-12）
+# 平台调研与首发方案（初版 2026-07-12，更新 2026-07-19）
 
 适用对象：中国大陆个人创业者  
 当前目标：用 POD、低库存方式跑通第一笔真实跨境订单。
 
-## 初步结论
+## 2026-07-19 路线更新：china 分支
+
+当前主链路调整为：
+
+- 销售平台：eBay.com
+- 卖家主体：中国大陆个人卖家
+- 收款：Payoneer，已与 eBay 连接
+- 供应商候选：CJdropshipping 中国 POD
+- 首发品类：一个原创基础款 T 恤 SKU
+- 执行方式：手工刊登、手工履约优先；不把自动集成视为已验证能力
+
+调整原因：Printful 使用海外生产地点，商品推送 eBay 时触发当前个人卖家账户的物品所在地限制。将海外实际发货商品虚报为中国发货不符合 eBay 对物品所在地、物流和揽收扫描的要求。
+
+这条路线当前为“有条件接受”：eBay + Payoneer 已通过账户 Gate，但 CJ 的具体 SKU、供货关系、生产地、物流线路和首扫时效仍需逐项验证。执行清单见 `cjdropshipping/docs/10-cj-ebay-china-pilot.md`。
+
+## 2026-07-12 初步结论（历史快照）
 
 推荐首发组合：
 
@@ -16,6 +31,8 @@
 - 首批实验：10 个商品
 
 最终选择仍需通过实际账户审核验证。
+
+该初步结论的 Printful 供应商部分已被 `D-20260719-003` 替代，保留本节用于记录路线变化依据。
 
 ## 平台对比
 
@@ -73,7 +90,23 @@ eBay 负责流量、支付、订单、消息和评价；Printful 负责按需生
 - 创建一个未发布商品草稿
 - 核对商品所在地、处理时间、物流和退货规则
 
+结果：账户和付款方式可配置，但海外生产地点无法通过当前 eBay Personal 账户的所在地校验，供应商 Gate 未通过。
+
 三个 Gate 全部通过后，正式把首发方案状态从 Proposed 改为 Accepted。
+
+## Gate D：CJdropshipping 中国履约
+
+以下条件必须同时满足：
+
+- CJ 账户可正常使用 POD、样品和订单功能。
+- 选定 SKU 明确在中国生产，并从可核验的中国仓或供应商地址发货。
+- CJ 书面确认允许卖家在 eBay 转售该 SKU，并按订单直接发给买家。
+- 物流服务属于 eBay 集成或认可服务，且美国订单能在刊登处理时间内产生揽收扫描。
+- 商品成本、印花费、运费、平台费、退款风险和汇率损耗已进入毛利表。
+- 样品的面料、尺码、印花、包装通过人工检查。
+- 手工创建的 eBay 中国所在地草稿通过账户和类目校验。
+
+注意：CJ 官方帮助页说明，从 CJ 直接向 eBay 刊登要求 Business 账户。当前个人卖家不能把 CJ 的“一键刊登”作为前置假设，第一单默认手工创建 eBay 刊登并手工履约。
 
 ## Plan B
 
@@ -85,17 +118,18 @@ eBay 负责流量、支付、订单、消息和评价；Printful 负责按需生
 
 但 TeePublic 的账户分类会影响站内搜索曝光；Pending 和 Apprentice 账户不能获得正常站内搜索曝光，因此首批约 10 个设计必须保持原创、完整和高质量。
 
-## 官方资料
+## 本轮直接依据的官方资料
 
-- eBay 个人卖家管理支付注册流程
-- eBay 管理支付及 Payoneer
-- eBay Drop Shipping 政策
-- Printful 连接 eBay
-- Printful Wallet
-- Payoneer 中国大陆个人账户注册
-- Etsy Payments 支持国家
-- Amazon 中国卖家要求
-- TikTok Shop 中国主体入驻指南
-- TeePublic 账户分类和收款
-- Redbubble 账户费用
-- Printify eBay US 限制
+核验日期：2026-07-19。
+
+- [eBay Direct Shipping Policy](https://export.ebay.com/sea-en/policies/direct-shipping-policy/)：中国大陆所在地商品涉及 SpeedPAK/认可物流、跟踪号上传和处理时间内揽收扫描要求。
+- [eBay Dropshipping Policy](https://www.ebay.com/help/policies/listing-policies/drop-shipping-policy?id=4176)：允许通过批发供应商代发；不允许成交后从其他零售商或市场采购并直发买家。
+- [eBay Drop Shipping Guide](https://export.ebay.com/en/services-tools/shipping/shipping-tips-and-best-practice/drop-shipping/)：要求卖家拥有库存，或在刊登前已与批发供应商达成供货协议。
+- [CJ：连接 eBay](https://cjdropshipping.com/article-details/44)：CJ 支持 eBay 授权和订单履约，但本项目仍需实测个人账户边界。
+- [CJ：eBay 刊登失败原因](https://cjdropshipping.com/article-details/69)：CJ 官方说明其直接刊登路径要求 eBay Business 账户。
+- [CJ：POD 使用说明](https://cjdropshipping.com/article-details/42?menuActiveIdx=0&menuOpenIdx=2)：支持选择 POD 商品、上传设计、保存并直接下单。
+- [CJ：兼容平台](https://www.cjdropshipping.com/article-details/Compatible-Platforms-to-Which-You-Can-List-CJ-s-Products)：列出 eBay 对接，同时说明不支持的平台可手工刊登和下单；是否适用于个人 eBay 必须以实际 Gate 为准。
+- [CJ：仓库 FAQ](https://www.cjdropshipping.com/help-center?faqType=5&navType=faq&pageNum=9&scrollToNum=400)：列出中国仓；具体 SKU 的实际生产和发货地址仍需单独确认。
+- [CJ POD](https://cjdropshipping.com/printonDemand/home)：支持按单生产、样品和 POD 履约。
+
+早期其他平台与供应商资料仍保留在项目调研证据中，但不作为 china 分支当前执行依据。

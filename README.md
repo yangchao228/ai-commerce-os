@@ -35,13 +35,24 @@ AI 能显著降低这些环节的试错成本，但前提是：
 
 ## 第一阶段建议范围
 
-- 平台候选：Etsy 或其他适合原创/按需印刷商品的平台
-- 供应链：Print-on-Demand（POD）
-- 首个品类候选：T 恤、贴纸、马克杯三选一
+- 平台：eBay.com，中国大陆 Personal 卖家
+- 收款：Payoneer
+- 供应链候选：CJdropshipping 中国生产/中国发货的 Print-on-Demand（POD）
+- 首个品类：一个原创基础款 T 恤 SKU
 - 选题方向：热点快反、情绪表达、职业身份、兴趣圈层、节日场景
 - 禁止方向：明显侵权 IP、未经许可的名人肖像、品牌 Logo、政治敏感及高争议内容
 
-最终平台、供应商和品类必须经过调研后写入 Decision Log。
+当前路线在 `china` 分支执行。eBay + Payoneer 账户链路已建立；CJ 的具体 SKU、供货关系、中国生产地、认可物流和样品质量仍需通过 Gate，不能把自动集成当作已验证能力。
+
+## 三套业务玩法
+
+| 玩法 | 角色 | 当前状态 | 入口 |
+|---|---|---|---|
+| CJdropshipping + eBay | 首单完整经营主实验 | 有条件执行，供应商与履约 Gate 待验证 | [`cjdropshipping/`](cjdropshipping/) |
+| TeePublic | 原创设计需求验证辅实验 | 执行中，账户分类与需求信号待验证 | [`teepublic/`](teepublic/) |
+| Printful + eBay | 海外 POD 历史候选路线 | 已暂停，被中国履约方案替代 | [`printful/`](printful/) |
+
+各玩法的执行文档和实验附件在对应目录维护；跨玩法的决策、实验索引、指标、模板和内容系统继续由根目录统一维护。
 
 ## 业务 Loop
 
@@ -90,8 +101,17 @@ ai-commerce-os/
 │   ├── 05-metrics.md
 │   ├── 06-agent-roadmap.md
 │   ├── 07-first-order-sop.md
-│   ├── 08-platform-research-2026-07.md
-│   └── 09-teepublic-ai-business-playbook.md
+│   └── 08-platform-research-2026-07.md
+├── cjdropshipping/
+│   ├── README.md
+│   └── docs/
+│       └── 10-cj-ebay-china-pilot.md
+├── teepublic/
+│   ├── README.md
+│   ├── docs/
+│   └── assets/
+├── printful/
+│   └── README.md
 ├── content/
 │   ├── README.md
 │   ├── series-plan.md
@@ -141,7 +161,7 @@ ai-commerce-os/
 4. 每次关键选择写入 `docs/03-decision-log.md`
 5. 每次上架测试写入 `docs/04-experiment-log.md`
 
-如果 eBay + Printful 账户 Gate 未通过，或明确批准 TeePublic 独立实验，按 `docs/09-teepublic-ai-business-playbook.md` 执行首批 10 个设计验证。
+当前主实验按 [`cjdropshipping/docs/10-cj-ebay-china-pilot.md`](cjdropshipping/docs/10-cj-ebay-china-pilot.md) 验证 eBay + CJ 中国履约；TeePublic 仍是独立的设计需求验证辅链路，执行手册见 [`teepublic/docs/09-teepublic-ai-business-playbook.md`](teepublic/docs/09-teepublic-ai-business-playbook.md)。
 
 ## 项目阶段
 

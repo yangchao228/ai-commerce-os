@@ -21,10 +21,16 @@
 - 主要变量：
 - 保持不变的变量：
 - 成功标准：
+- Winner 阈值：
+- Potential 阈值：
+- Weak 阈值：
+- Inconclusive 阈值：
+- 阈值负责人：
+- 阈值冻结时间（必须早于首件发布）：
 - 预算：
 - 开始时间：
 - 结束时间：
-- 结果数据：
+- 结果数据（每项记录数值、`Measured / N/A / Unknown`、采集时间和证据路径）：
   - 曝光：
   - 点击：
   - 收藏：
@@ -34,6 +40,156 @@
   - 成本：
   - 毛利：
 - 证据：
+- 学习状态：Winner / Potential / Weak / Inconclusive
 - 结论：Validated / Invalidated / Inconclusive
 - 学到什么：
 - 下一步：
+
+---
+
+## 当前实验
+
+### EXP-20260719-001：大陆个人 eBay + CJ 中国 POD 首单可行性
+
+- 日期：2026-07-19
+- 状态：Planned
+- 负责人：Chao
+- 商品/链接：原创星盘修行主题 T 恤；CJ SKU 待选
+- 目标用户：美国市场中喜欢东方幻想、宇宙和修行视觉主题的成年人
+- 机会来源：Printful 海外物品所在地阻塞后的中国履约替代路线
+- 核心假设：中国大陆个人 eBay 卖家可以手工刊登一个中国生产、中国发货的 CJ POD 商品，并通过 eBay 认可物流完成真实履约。
+- 主要变量：供应商改为 CJdropshipping 中国 POD；物品所在地改为实际中国发货地；首单手工履约。
+- 保持不变的变量：eBay Personal、Payoneer、目标市场美国、原创星盘设计、基础款 T 恤、单 SKU 试验。
+- 前置 Gate：
+  - CJ 具体 SKU 的中国生产和发货证据
+  - 刊登前供货/转售和数据用途书面确认
+  - eBay 认可物流、跟踪号格式和处理时间内揽收扫描
+  - 样品质量和成本通过
+  - eBay Personal 手工草稿通过校验
+- 成功标准：
+  - 最低成功：Gate 全部通过且一个真实商品成功上线
+  - 完整成功：产生一笔真实合规订单，完成 CJ 履约、买家签收、eBay 发款、Payoneer 到账和真实毛利计算
+  - 有效失败：任一 Gate 被官方规则、客服书面回复或实际页面错误明确否定，并形成可定位证据
+- 预算：待确认；不得突破项目总试验预算
+- 开始时间：2026-07-19
+- 结束时间：Gate 完成后 14 天，或触发停止条件
+- 结果数据：
+  - 曝光：N/A
+  - 点击：N/A
+  - 收藏：N/A
+  - 加购：N/A
+  - 订单：N/A
+  - 收入：N/A
+  - 成本：N/A
+  - 毛利：N/A
+- 证据：`cjdropshipping/docs/10-cj-ebay-china-pilot.md`；敏感截图和客服工单保存在 Git 忽略的 `private/`
+- 结论：Inconclusive
+- 学到什么：待执行
+- 下一步：建立 CJ 账户，选择一个中国 POD T 恤候选并完成 SKU/物流客服确认。
+
+---
+
+### EXP-20260720-001：TeePublic 原创东方幻想设计需求验证
+
+- 日期：2026-07-20
+- 状态：Running
+- 负责人：Chao
+- 商品/链接：`Celestial Cultivation — Sword of the Immortal Realm`；https://www.teepublic.com/t-shirt/96102974-celestial-cultivation-sword-of-the-immortal-realm
+- 目标用户：美国市场中喜欢 Xianxia、东方幻想、宇宙和修行视觉主题的青少年及成年人
+- 机会来源：用 TeePublic 的平台商城、定价、生产和履约能力，低成本验证原创设计是否能获得真实需求信号
+- 核心假设：一组经过人工筛选和合规复核的原创东方幻想设计，可以通过 TeePublic 账户分类与搜索 Gate，并在 30 天内获得可归因的真实需求信号
+- 主要变量：TeePublic 渠道；首批 10 个原创设计；自然英文标题、1 个主标签和 5–10 个相关辅助标签；小规模站外自然流量
+- 保持不变的变量：目标市场美国、东方幻想细分人群、原创和非 IP 视觉、平台统一定价、零付费广告、人工审核后手工发布
+- 前置 Gate：
+  - [ ] 真实身份、收款和税务资料完成平台验证（Payoneer 已激活；身份和税务状态待单独核验）
+  - [x] 店铺头像、Banner、英文简介和真实社交主页完成（用户于 2026-07-20 提供店铺页截图）
+  - [ ] 首批 10 个设计均通过视觉、原创性和合规 QA（当前 4 件已发布；TP-D05 已通过本地素材 Gate，但成图后相似性和发布 Gate 未完成）
+  - [ ] 每个设计的源文件、发布文件和验证证据可追溯（当前 4 件已发布；TP-D05 源图、Alpha、母版、TeePublic 候选和本地 mockup 已可追溯）
+- 成功标准：
+  - 账户 Gate：账户分类为 Artisan
+  - 搜索 Gate：至少 8 个设计可通过准确标题或独特标签在无痕窗口定位
+  - 流量 Gate：获得至少 30 次可归因的外部商品点击
+  - 商业成功：30 天内产生至少 1 笔真实订单，并在 Earnings Report 中形成可核对收益
+  - 有效失败：账户被分为 Apprentice、账户/收款 Gate 无法完成，或达到流量 Gate 后仍无订单；均需保存页面、邮件或数据证据
+- 学习阈值状态：Frozen；用户确认 TP-O01 与方向 A 时一并冻结；首件商品已先于 v1.1 阈值建立，按迁移例外记录
+- 阈值负责人：Chao
+- 阈值冻结时间：2026-07-20；早于 TP-D02 生图
+- Winner：账户为 Artisan，且需求观察 30 天内至少产生 1 笔可在 Earnings Report 核对的真实订单
+- Potential：账户为 Artisan、累计至少 30 次可归因商品点击且尚无订单，但至少一个设计出现收藏、互动或显著高于其他设计的点击信号
+- Weak：账户为 Artisan、累计至少 30 次可归因商品点击、30 天无订单，且没有设计形成显著差异化信号
+- Inconclusive：账户未获得 Artisan、累计可归因商品点击少于 30，或关键搜索/销售数据缺失
+- 预算：付费广告预算为 0；设计、QA 和分发时间单独记录
+- 开始时间：2026-07-20
+- 结束时间：2026-08-18，或提前触发有效失败条件
+- 首件商品资料：
+  - 设计标题：`Celestial Cultivation — Sword of the Immortal Realm`
+  - 主标签：`xianxia`
+  - 发布文件：`teepublic/assets/products/first-order/celestial-cultivation-transparent-teepublic-5600x5600-150dpi-v3.png`
+  - 商品状态：已发布；公开直链于 2026-07-20 返回 HTTP 200
+  - 商品 URL：https://www.teepublic.com/t-shirt/96102974-celestial-cultivation-sword-of-the-immortal-realm
+  - 账户分类：Pending（用户提供的账户页截图，2026-07-20）
+  - 收款配置：Payoneer Active（用户提供的账户页截图，2026-07-20）
+  - 店铺资料：头像、Banner、英文简介和 X 社交链接已完成（用户提供的店铺页截图，2026-07-20）
+  - 站内收录：N/A（Pending 账户当前没有站内搜索资格）
+- 第二件商品资料：
+  - 设计编号：`TP-D02`
+  - 设计标题：`Celestial Magic Book Portal - Fantasy Reader Gift`
+  - 主标签：`fantasy`
+  - 发布文件：`teepublic/assets/products/tp-d02-celestial-realm-teepublic-6000x6600-150dpi-v1.png`
+  - 商品状态：用户于 2026-07-21 手工发布；公开直链返回 HTTP 200
+  - 商品 URL：https://www.teepublic.com/t-shirt/96154768-celestial-magic-book-portal-fantasy-reader-gift
+  - 默认商品：Black T-Shirt；公开商品图主体居中且无明显裁切
+  - 站内收录：N/A（公开 HTML 为 `robots=noindex`、`googlebot=none`）
+- 第三件商品资料：
+  - 设计编号：`TP-D03`
+  - 设计标题：`Celestial Scribe Guild - Fantasy Writer Gift`
+  - 主标签：`writer`
+  - 发布文件：`teepublic/assets/products/tp-d03-celestial-scribe-guild-teepublic-6000x6600-150dpi-v1.png`
+  - 商品状态：用户于 2026-07-22 手工发布；公开直链返回 HTTP 200
+  - 商品 URL：https://www.teepublic.com/t-shirt/96224551-celestial-scribe-guild-fantasy-writer-gift
+  - 默认商品：Black T-Shirt；公开商品图主体居中且无明显裁切
+  - 站内收录：N/A（公开 HTML 为 `robots=noindex`、`googlebot=none`）
+- 第四件商品资料：
+  - 设计编号：`TP-D04`
+  - 设计标题：`Celestial Moth Apothecary - Witchy Herbalist Gift`
+  - 主标签：`moth`
+  - 发布文件：`teepublic/assets/products/tp-d04-celestial-moth-apothecary-teepublic-6000x6600-150dpi-v1.png`
+  - 商品状态：用户于 2026-07-22 手工发布；公开直链返回 HTTP 200
+  - 商品 URL：https://www.teepublic.com/t-shirt/96231044-celestial-moth-apothecary-witchy-herbalist-gift
+  - 默认商品：Black T-Shirt；公开商品图主体居中且无明显裁切
+  - 站内收录：N/A（公开 HTML 为 `robots=noindex`、`googlebot=none`）
+  - 合规备注：公开关键词 / 图片搜索初筛通过但带竞争备注；用户反馈已手工完成上传式 Google Lens / TinEye 真反向图片复查，结果无问题
+  - 标签备注：公开页 Applied Tags 显示 `mystica`，疑似由 `mystical nature` 被平台截断或处理；建议后续可编辑为 `mystical` 或删除
+- 第五件候选资料：
+  - 设计编号：`TP-D05`
+  - 机会编号：`TP-O21`
+  - 工作名：`Moonlit Astrolabe Navigator`
+  - 当前状态：条件上架草案已建立；本地 Alpha v2、母版、TeePublic 候选文件、本地 mockup 和公开相似表达初筛已完成；上传式真反向图片复查后置为批量补检；未上传、未发布
+  - 推荐方向：`A - Moonlit Astrolabe Lantern`
+  - 提示词路径：`teepublic/assets/experiments/EXP-20260720-001/prompts/TP-D05-direction-a-chatgpt-flat-magenta-source-v1.md`
+  - 源图：`teepublic/assets/products/tp-d05-moonlit-astrolabe-navigator-flat-magenta-source-v1.png`
+  - 本地 Alpha：`teepublic/assets/products/tp-d05-moonlit-astrolabe-navigator-local-alpha-v2.png`
+  - 母版：`teepublic/assets/products/tp-d05-moonlit-astrolabe-navigator-master-6000x6600-300dpi-v2.png`
+  - TeePublic 候选文件：`teepublic/assets/products/tp-d05-moonlit-astrolabe-navigator-teepublic-6000x6600-150dpi-v2.png`
+  - 本地 QA：`LOCAL_ASSET_GATE_PASS_WITH_WARNINGS_TRUE_REVERSE_PENDING`；`LOCAL_MOCKUP_PASS_WITH_LIMITATIONS`
+  - 公开相似表达初筛：`PUBLIC_SIMILARITY_PASS_WITH_NOTES_TRUE_REVERSE_PENDING`
+  - 条件上架资料：`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D05-upload-package-conditional-20260723.md`
+  - 评分结果：`TeePublic Opportunity Profile v1.1` 加权总分 `4.15/5`；需求证据按最低 Go 线 `3/5` 保守记录
+  - 合规备注：USPTO live + IC 025 精确和三词扩展查询均返回 `No results found`；该结论只是 knock-out 初筛，不是法律意见
+- 结果数据：
+  - 已发布设计：4
+  - 店铺资料完成度：已完成当前阶段要求
+  - Under Review：0（店铺页截图，2026-07-20）
+  - Followers：0（店铺页截图，2026-07-20）
+  - 曝光：N/A
+  - 外部点击：N/A
+  - 收藏：N/A
+  - 订单：0（账户页截图，2026-07-20；TP-D03 发布后未复核）
+  - 收入：USD 0.00（账户页截图，2026-07-20；TP-D03 发布后未复核）
+  - 成本：N/A
+  - 毛利：N/A
+- 证据：`docs/03-decision-log.md` 中 `D-20260719-002`、`D-20260720-004`、`D-20260720-005`、`D-20260720-006`、`D-20260722-001`、`D-20260722-006`、`D-20260722-007`、`D-20260722-008`、`D-20260723-001`、`D-20260723-002`；`teepublic/docs/09-teepublic-ai-business-playbook.md`；`knowledge/platforms/pod-placement-artwork-cross-platform-spec-2026-07.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/trends/2026-07-20-us-opportunity-scan.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/2026-07-20-top3-rescore-v1.1.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/2026-07-21-tp-d03-shortlist-v1.1.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/2026-07-22-tp-d04-shortlist-v1.1.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/2026-07-22-tp-d05-shortlist-v1.1.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/ip/2026-07-20-top3-name-risk-screening.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/ip/2026-07-22-tp-d03-public-similarity-screening.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/ip/2026-07-22-tp-d04-public-similarity-screening.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/ip/2026-07-23-tp-d05-public-similarity-screening.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D02-codex-skill-alpha-v8-qa.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D03-chatgpt-manual-v1-qa.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D03-ai-lettering-acceptance-20260722.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D03-publish-gate-2026-07-22.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D04-source-local-alpha-v1-qa.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D04-master-local-mockup-gate-20260722.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D04-upload-package-draft-20260722.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D04-publish-gate-2026-07-22.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D05-source-local-alpha-v2-qa.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D05-master-local-mockup-gate-20260723.md`；`teepublic/assets/experiments/EXP-20260720-001/evidence/qa/TP-D05-upload-package-conditional-20260723.md`；`teepublic/assets/experiments/EXP-20260720-001/opportunities/TP-O18-celestial-scribe-guild.md`；`teepublic/assets/experiments/EXP-20260720-001/opportunities/TP-O13-celestial-moth-apothecary.md`；`teepublic/assets/experiments/EXP-20260720-001/opportunities/TP-O21-moonlit-astrolabe-navigator.md`；`teepublic/assets/experiments/EXP-20260720-001/design-briefs/TP-D03-celestial-scribe-guild.md`；`teepublic/assets/experiments/EXP-20260720-001/design-briefs/TP-D04-celestial-moth-apothecary.md`；`teepublic/assets/experiments/EXP-20260720-001/design-briefs/TP-D05-moonlit-astrolabe-navigator.md`；`teepublic/assets/experiments/EXP-20260720-001/prompts/TP-D02-direction-a-chatgpt-image-prompt-v1.md`；`teepublic/assets/experiments/EXP-20260720-001/prompts/TP-D02-direction-a-teepublic-primary-master-v3.md`；`teepublic/assets/experiments/EXP-20260720-001/prompts/TP-D03-chatgpt-manual-v2-layout-repair.md`；`teepublic/assets/experiments/EXP-20260720-001/prompts/TP-D04-direction-a-chatgpt-flat-magenta-source-v1.md`；`teepublic/assets/experiments/EXP-20260720-001/prompts/TP-D05-direction-a-chatgpt-flat-magenta-source-v1.md`；Google Trends 美国过去 12 个月两批 53 周原始 CSV 及计算摘要；首件商品 PNG 及对应 `.validation.json`；TP-D02 透明源文件、母版、TeePublic 文件及对应校验 JSON；TP-D03 TeePublic 候选文件及对应校验 JSON；TP-D04 源文件、本地 Alpha、母版、TeePublic 候选文件、processing JSON、validation JSON、本地 mockup、公开商品 URL、HTTP 200 和 Black T-shirt 商品图；TP-D05 源文件、本地 Alpha v2、母版、TeePublic 候选文件、processing JSON、validation JSON、本地 mockup、公开相似表达初筛和条件上架资料；用户提供的账户页与店铺页截图待归档到 Git 忽略的 `private/`
+- 学习状态：Inconclusive
+- 结论：Inconclusive
+- 学到什么：TeePublic 按非透明内容边界判断上传尺寸；商品价格由平台统一控制；启用的商品必须选择默认颜色；首件商品已完成从文件修正、元数据填写、商品配置到发布的人工闭环；公开直链可访问，账户当前为 Pending，Payoneer 已激活；店铺视觉与简介已经形成统一的蓝金仙侠宇宙定位；下一款不能直接从 AI 灵感进入生图，已用 Pinterest 趋势、TeePublic 公开搜索和 Google Trends 两批 53 周对比建立 20 个候选；v1.1 重评后，改名且采用无文字主视觉的 `TP-O01 Celestial Realm Reading Society` 得分 4.50 并通过硬 Gate，`Astral Dragon Keeper` 和 `Mistbound Realm Explorer` 均因现有 IP 语义污染未通过；`fantasy book club` 与 `dragon aesthetic` 有持续且改善的数据，`alchemy aesthetic` 只有 3 周非零并受游戏词污染；Google Trends 自动化新 profile 仍会 429，成功链路是复用已有会话、等待组件就绪并下载 CSV；built-in `image_gen` 洋红底路径已证明可以本地转成 RGBA 和透明角，但首个候选因门框分叉、星点数量、背景均匀性和洋红边未通过，后续编辑及重新生成均遇到图像服务网络错误
+- 下一步：TP-D05 条件上架资料已就绪；用户可手工上传 TeePublic，复核官方 Black / Navy / Dark Heather / White 预览，并在确认 Terms 后发布。发布后将 TP-D05 纳入 24-48 小时内的批量上传式 Google Lens / TinEye 真反向图片补检；补检完成前不做付费推广，异常则下架 / 删除 / 改稿。TP-D04 已由用户手工发布，公开 URL 返回 HTTP 200，Black T-shirt 商品图主体居中且无明显裁切；公开 HTML 为 `robots=noindex` / `googlebot=none`，不记为站内收录成功。用户反馈已手工完成 TP-D04 Google Lens / TinEye 上传式真反向图片复查，结果无问题。公开页 Applied Tags 中 `mystica` 疑似平台截断词，建议后续如可编辑则改为 `mystical` 或删除。后续继续观察账户分类、搜索资格、销售和 Earnings Report 信号；仍遵守“用户手工发布、Codex 发布后收口证据”的边界。Printful、CJ 当前不进入 SKU Gate

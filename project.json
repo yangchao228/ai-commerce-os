@@ -1,6 +1,6 @@
 {
   "project": "AI Commerce OS",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "phase": "business-validation",
   "north_star": "valid_experiments",
   "goal_30_days": "first_cross_border_order",
@@ -11,13 +11,38 @@
     "compliance_first",
     "evidence_driven"
   ],
-  "proposed_launch_stack": {
-    "market": "US",
-    "platform": "eBay.com",
-    "seller_type": "personal",
-    "payout": "Payoneer",
-    "pod": "Printful",
-    "category": "unisex_tshirt",
-    "status": "pending_account_validation"
+  "commerce_tracks": {
+    "cjdropshipping": {
+      "directory": "cjdropshipping",
+      "role": "primary_fulfillment_experiment",
+      "market": "US",
+      "platform": "eBay.com",
+      "seller_type": "personal",
+      "payout": "Payoneer",
+      "model": "china_pod_dropshipping",
+      "category": "unisex_tshirt",
+      "status": "conditional_active"
+    },
+    "teepublic": {
+      "directory": "teepublic",
+      "role": "design_demand_validation",
+      "market": "US",
+      "platform": "TeePublic",
+      "payout": "Payoneer",
+      "model": "marketplace_pod",
+      "category": "unisex_tshirt",
+      "status": "active_auxiliary"
+    },
+    "printful": {
+      "directory": "printful",
+      "role": "historical_overseas_pod_candidate",
+      "market": "US",
+      "platform": "eBay.com",
+      "seller_type": "personal",
+      "payout": "Payoneer",
+      "model": "overseas_pod",
+      "category": "unisex_tshirt",
+      "status": "superseded"
+    }
   }
 }
