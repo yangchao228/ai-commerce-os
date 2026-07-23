@@ -8,3 +8,5 @@ tmp/
 private/
 secrets/
 *.log
+output/
+docs/goals/*/.goalbuddy-board/

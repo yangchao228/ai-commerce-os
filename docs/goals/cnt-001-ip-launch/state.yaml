@@ -1,0 +1,908 @@
+version: 2
+
+goal:
+  title: "CNT-001 个人 IP 启动引导篇"
+  slug: "cnt-001-ip-launch"
+  kind: existing_plan
+  tranche: "Validate the supplied plan, produce the complete bounded CNT-001 content package, review it, fix confirmed gaps, and prove the full owner outcome."
+  status: done
+  oracle:
+    signal: "Final Judge confirms the seven reader questions, three-platform package, disclosure boundaries, metadata, links, and final diff all pass."
+    cadence: "after each Worker package and at final audit"
+    final_proof: "Receipt-backed T999 audit with full_outcome_complete: true."
+  intake:
+    original_request: "Prepare an executable GoalBuddy board for CNT-001 personal IP launch content, then stop and print the exact /goal command."
+    interpreted_outcome: "Existing CNT-001 assets become a fact-checked, human-reviewable mother draft and complete WeChat, Zhihu, and Xiaohongshu release package without publishing."
+    input_shape: existing_plan
+    audience: "Human 3.0 and one-person-company readers, personal producers, and cross-border-commerce beginners"
+    authority: approved
+    proof_type: review
+    completion_proof: "Final Judge maps receipts and verification to the supplied Goal Oracle and records full_outcome_complete: true."
+    likely_misfire: "Rewrite from scratch, expose active-experiment/account details, overclaim demand validation, or keep the intro article blocked by superseded disclosure metadata."
+    blind_spots_considered:
+      - "The three allowed files already contain uncommitted changes and must be preserved rather than reset."
+      - "High-level first-product publication is allowed, but product URL, exact progress, account category, and payout status are prohibited."
+      - "Planned dates do not authorize actual platform publication."
+    existing_plan_facts:
+      - "Preserve the user-supplied T001, T002, T003, T004, T005, T999 sequence."
+      - "Worker may edit only source.md, publish-pack.md, and todo.md."
+      - "The final article must preserve the supplied 2026-07-11 through 2026-07-20 timeline and public/private boundary."
+
+rules:
+  pm_owns_state: true
+  one_active_task: true
+  max_write_workers: 1
+  no_implementation_without_worker_or_pm_task: true
+  no_completion_without_judge_or_pm_audit: true
+  planning_is_not_completion: true
+  queued_required_worker_blocks_completion: true
+  continuous_until_full_outcome: true
+  missing_input_or_credentials_do_not_stop_goal: true
+  exact_human_approval_can_terminal_wait: true
+  preserve_and_validate_existing_plan: true
+  intake_misfire_must_be_audited: true
+  goal_pressure_requires_oracle: true
+  no_completion_on_weak_proof: true
+  slice_policy:
+    max_consecutive_tiny_tasks: 2
+    prefer_vertical_slices: true
+    judge_picks_largest_safe_slice: true
+    worker_completes_whole_slice: true
+
+agents:
+  scout: installed
+  worker: installed
+  judge: installed
+
+visual_board:
+  selected: local
+  local:
+    status: live
+    url: "http://goalbuddy.localhost:41737/cnt-001-ip-launch/"
+    command: "node /Users/yangchao/.codex/plugins/cache/goalbuddy/goalbuddy/0.4.1/skills/goal-prep/surfaces/local-goal-board/scripts/local-goal-board.mjs --goal docs/goals/cnt-001-ip-launch"
+
+active_task: null
+
+tasks:
+  - id: T001
+    type: scout
+    assignee: Scout
+    status: done
+    reasoning_hint: low
+    objective: "Read-only map the repository evidence, disclosure boundaries, conflicts, and missing proof required for CNT-001."
+    inputs:
+      - "User-supplied goal plan"
+      - "AGENTS.md"
+      - "content/README.md"
+      - "content/series-plan.md"
+      - "content/journal/2026-W29.md"
+      - "content/topics/CNT-001-project-origin/source.md"
+      - "content/topics/CNT-001-project-origin/publish-pack.md"
+      - "docs/03-decision-log.md"
+      - "docs/04-experiment-log.md"
+      - "docs/08-platform-research-2026-07.md"
+      - "cjdropshipping/README.md"
+      - "cjdropshipping/docs/10-cj-ebay-china-pilot.md"
+      - "teepublic/README.md"
+      - "teepublic/docs/09-teepublic-ai-business-playbook.md"
+      - "todo.md"
+    constraints:
+      - "Read-only."
+      - "Do not edit content or control files."
+      - "Use Decision Log, Experiment Log, and newer dated evidence when repository statements conflict."
+      - "Record hashes and the existing diff for the three allowed files so later work can distinguish pre-existing changes."
+    expected_output:
+      - "Public facts"
+      - "Delayed or private facts"
+      - "Conflicting statements"
+      - "Missing evidence"
+      - "Baseline hashes and dirty diff for allowed files"
+    receipt:
+      result: done
+      summary: "已完成只读证据地图。主线已由 Printful 切换为 eBay + Payoneer + CJ 中国履约；TeePublic 仅为需求验证辅链路，首件上线不等于需求成立。当前三平台包齐备，但披露日期元数据与 Goal 冻结意图冲突，需 Judge 裁定。三份允许文件均已有未提交修改，基线哈希和 diff 指纹已记录。"
+      evidence:
+        - path: docs/03-decision-log.md
+          finding: "D-20260711-001 确认30天第一单目标；D-20260719-003 以较新决策替代 Printful 供应商路线，CJ 仍须通过 SKU、产地、物流、样品和账户 Gate。"
+        - path: docs/04-experiment-log.md
+          finding: "EXP-20260719-001 为 Planned/Inconclusive；EXP-20260720-001 为 Running/Inconclusive。TeePublic 首件已发布、账户 Pending、首批1/10，但身份税务、搜索、流量、订单和收益均未形成完成证据。"
+        - path: content/journal/2026-W29.md
+          finding: "7月13日至19日指标不含7月20日上架；7月20日进展单列补记。"
+        - path: content/README.md
+          finding: "source.md 是正文权威源，publish-pack.md 不复制正文；Private 包括身份、账户、支付、税务、客户和订单明细；活跃实验链接、精确关键词和细分市场为 Delayed。"
+        - path: content/topics/CNT-001-project-origin/source.md
+          finding: "正文1900个中文字符，覆盖主辅链路、错位竞争、原创/IP边界、人机分工与Human3.0；状态 Draft。"
+        - path: content/topics/CNT-001-project-origin/publish-pack.md
+          finding: "公众号、知乎、8页小红书脚本及文案齐备；human_approved=false，批准字段均为N/A，尚未发布。"
+        - path: teepublic/docs/09-teepublic-ai-business-playbook.md
+          finding: "Pending 店铺可通过直链访问但不能进入站内搜索；账户分类影响收益。内部7天等待上限不是平台承诺。"
+        - path: cjdropshipping/docs/10-cj-ebay-china-pilot.md
+          finding: "CJ 自动刊登、订单同步和物流回传不得写成已验证能力；Personal 账户路径默认手工执行。"
+        - path: git
+          finding: "允许文件均为已修改状态；diff统计为152 insertions/44 deletions，git diff --check通过；完整diff SHA-256为97b166abc03f017e7dec83d75fe9d37c54850ee1641b0844b91714bac3bdc4b2。"
+      facts:
+        - category: public
+          items: "项目自2026-07-11开始，目标是在30天内取得第一笔真实跨境订单，或形成可定位的失败证据。,最初候选为eBay + Payoneer + Printful；2026-07-19因物品所在地限制改为eBay + Payoneer + CJ中国POD。,TeePublic是设计需求验证辅链路，不替代完整经营主链路。,2026-07-20 TeePublic首件原创商品已发布；可公开到‘首件上线、账户仍待分类、首批仍在推进’的高层状态。,首件上线仅证明人工发布链路跑通，不证明需求、搜索曝光、订单或可持续收入。,原创边界可公开：不使用角色、名称、Logo、截图、台词、名人肖像或可识别官方视觉。"
+        - category: delayed_or_private
+          items: "延迟：活跃实验商品URL、精确关键词、具体细分市场、具体SKU、机会卡和实时实验进度。,私密：账户分类细节、Payoneer状态、身份、税务、收款、客户、订单明细、原始截图和客服工单。,CJ具体供货关系、生产地、发货地、物流、样品质量、成本及毛利在Gate完成前不得写成确认事实。"
+        - category: baseline
+          items: "[object Object]"
+      contradictions:
+        - older: "D-20260719-002仍写eBay + Payoneer + Printful为主链路。"
+          newer: "D-20260719-003及7月20日证据已改为eBay + Payoneer + CJ中国履约。"
+          resolution_basis: "采用较新决策D-20260719-003。"
+        - older: "W29正文称截至7月19日真实商品尚未发布。"
+          newer: "7月20日补记和Experiment Log确认TeePublic首件已发布。"
+          resolution_basis: "保持W29统计窗口不变，将7月20日作为后续状态。"
+        - older: "当前source/publish-pack把observation_window_end和release_after设为2026-08-18，并计划8月19日至21日发布。"
+          newer: "Goal board明确用户批准高层首件披露，并在T003验收中要求observation_window_end=N/A、release_after=2026-07-20。"
+          resolution_basis: "需Judge冻结最终披露口径；不得由Worker自行猜测。"
+        - older: "当前正文公开Pending、Payoneer Active和1/10。"
+          newer: "Goal board将账户分类、收款状态和精确进度列为禁止披露。"
+          resolution_basis: "后续Worker应按Goal授权删除或泛化这些细节。"
+      ambiguity_requiring_judge:
+        - issue: "CNT-001是项目缘起而非实验结果复盘，是否将observation_window_end改为N/A并以2026-07-20作为release_after。"
+          impact: "决定三平台计划发布日期和发布闸门。"
+        - issue: "‘首件商品已发布’可公开到何种粒度。"
+          recommended_boundary: "仅保留高层事实；删除商品URL、Pending、Payoneer Active和1/10。"
+        - issue: "七问陌生读者测试的精确问题文本未出现在指定仓库输入中。"
+          impact: "T004/T999需从用户Goal Oracle或Judge规范补齐，当前只能确认正文覆盖人物动机、目标、主辅链路、AI作用、原创边界和未验证状态。"
+        - issue: "TeePublic首件上线与账户状态主要由仓库日志和用户截图记录，未在本Scout任务中进行外部实时复核。"
+          impact: "可作为仓库事实引用，但不应扩展为当前平台状态保证。"
+      commands:
+        - "sed/rg读取Goal board并确认T001范围、allowed_files与验收合同"
+        - "rg定向扫描全部指定输入中的日期、状态、公开边界和平台事实"
+        - "sed读取Decision Log、Experiment Log及CNT-001正文/发布包关键内容"
+        - "shasum -a 256记录三份允许文件基线"
+        - "git status/diff --stat/diff --numstat/diff --check核对预存修改"
+        - "git diff --unified=1并计算完整dirty diff SHA-256"
+        - "Python只读统计正文中文字符、8页脚本和审批字段"
+      note_needed: false
+  - id: T002
+    type: judge
+    assignee: Judge
+    status: done
+    reasoning_hint: high
+    objective: "Freeze the publishable facts, main title, core narrative, metadata override, and exact bounded Worker specification from T001 evidence and the user plan."
+    inputs:
+      - "T001 receipt"
+      - "User-supplied Goal Oracle and content requirements"
+    constraints:
+      - "Read-only; do not implement."
+      - "Treat the user's explicit high-level disclosure boundary and 2026-07-20 release metadata as approved intent, while rejecting prohibited active-experiment and account details."
+      - "Offer no more than three title candidates and choose one main title."
+      - "Do not expand Worker scope beyond the three allowed files."
+    expected_output:
+      - "Frozen public facts and prohibited facts"
+      - "Selected main title and core narrative"
+      - "Exact Worker objective"
+      - "allowed_files"
+      - "verify commands"
+      - "stop_if"
+    receipt:
+      result: done
+      decision: approved
+      full_outcome_complete: false
+      rationale: "T001 已提供足够证据冻结内容边界。可公开项目目标、路线调整、TeePublic 辅链路及首件上线这一高层事实；上线不得表述为需求验证。账户、支付、活跃实验和 CJ Gate 细节继续禁止披露。三文件单写入包边界清楚、可逆且验证完整，可进入 T003。"
+      evidence:
+        - kind: frozen_public_facts
+          items: "项目于 2026-07-11 开始，目标是在 30 天内取得第一笔真实跨境订单，或形成可定位的失败证据。,最初候选主链路为 eBay + Payoneer + Printful；2026-07-19 因物品所在地限制调整为 eBay + Payoneer + CJ 中国 POD。,TeePublic 是原创设计需求验证辅链路，不替代完整经营主链路。,截至 2026-07-20，可公开首件原创商品已经上线、首批尝试仍在推进。,首件上线只证明人工发布链路跑通，不证明需求、搜索曝光、订单或可持续收入。,原创边界可公开：不使用角色、名称、Logo、截图、台词、名人肖像或可识别官方视觉。,CJ 供应、生产、物流、样品、成本和毛利仍须经过 Gate，当前不能写成已验证能力。"
+        - kind: frozen_prohibited_facts
+          items: "商品 URL、精确关键词、具体细分市场、具体 SKU、机会卡和实时实验进度。,账户分类及 Pending 等状态、Payoneer Active 或其他收款状态、1/10 等精确进度。,身份、税务、客户、订单、支付、原始截图和客服工单信息。,未经 Gate 确认的 CJ 供货关系、生产地、发货地、物流、样品质量、成本及毛利。,任何把首件上线等同于市场需求成立、搜索曝光、订单成功或稳定收益的说法。"
+        - kind: title_decision
+          candidates: "我决定用30天，跑通第一笔真实跨境订单,从零开始，我把跨境电商做成了一场30天实验,AI能帮我做跨境电商，但判断必须留在人手里"
+          selected: "我决定用30天，跑通第一笔真实跨境订单"
+        - kind: core_narrative
+          value: "以第一人称讲清作者为何把跨境电商作为一场可证伪的30天业务实验：从初始路线到因真实限制切换主链路，再到用TeePublic作为原创设计辅实验；说明AI负责研究、整理和提效，人保留事实核验、风险取舍和最终判断；用首件上线证明行动已开始，同时明确需求、订单和收入尚未验证，落点是从内容消费者转向拥有判断权和数字资产的生产者。"
+        - kind: metadata_freeze
+          values: "[object Object]"
+        - kind: seven_question_reader_test
+          questions: "作者是谁，正在做什么项目？,为什么现在启动这场实验？,30天目标和失败判据是什么？,主链路、辅链路分别是什么，路线为何调整？,AI具体承担什么，人保留哪些判断？,当前哪些事实已经验证，哪些仍未验证？,原创与公开披露边界是什么，接下来如何继续？"
+        - kind: worker_package
+          objective: "在保留现有未提交修改和单一正文源结构的前提下，按冻结事实、标题、叙事与披露边界，一次完成约1800至2500个中文字符的第一人称母稿、公众号与知乎发布材料、8页小红书脚本及文案、发布前人工检查清单，并在 todo.md 补充任务记录和 Review；保持 Draft、human_approved=false、批准字段为 N/A，不发布、不提交。"
+          allowed_files: "content/topics/CNT-001-project-origin/source.md,content/topics/CNT-001-project-origin/publish-pack.md,todo.md"
+          verify: "python3 -c \"from pathlib import Path; import re; s=Path('content/topics/CNT-001-project-origin/source.md').read_text(); p=Path('content/topics/CNT-001-project-origin/publish-pack.md').read_text(); fm=lambda x:{m.group(1):m.group(2).strip() for m in re.finditer(r'^([a-z_]+):\\s*(.*)$',x.split('---',2)[1],re.M)}; a,b=fm(s),fm(p); keys=['content_id','period','status','business_stage','core_question','observation_window_end','release_after','disclosure']; assert all(a.get(k)==b.get(k) for k in keys),(a,b); assert a['content_id']=='CNT-001'; assert a['period']=='2026-07-11/2026-07-20'; assert a['status']=='Draft'; assert a['observation_window_end']=='N/A'; assert a['release_after']=='2026-07-20'; assert re.search(r'^human_approved:\\s*false$',p,re.M); body=s.split('---',2)[2]; count=sum('\\u4e00'<=c<='\\u9fff' for c in body); assert 1800<=count<=2500,count; rows=[line for line in p.splitlines() if re.match(r'^\\|\\s*[1-8]\\s*\\|',line)]; assert len(rows)==8,len(rows); print({'chinese_chars':count,'xiaohongshu_pages':len(rows)})\",! rg -n \"https://www\\.teepublic\\.com/|\\b1/10\\b|\\bPending\\b|Payoneer[[:space:]]+Active|api[_-]?key|access[_-]?token|client[_-]?secret|\\b1[3-9][0-9]{9}\\b|\\b[0-9]{17}[0-9Xx]\\b\" content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md,python3 -c \"from pathlib import Path; import re; paths=[Path('content/topics/CNT-001-project-origin/source.md'),Path('content/topics/CNT-001-project-origin/publish-pack.md')]; broken=[(str(path),target) for path in paths for target in [m.group(1).strip('<>').split('#',1)[0] for m in re.finditer(r'(?<!!)\\[[^\\]]*\\]\\((<[^>]+>|[^)\\s]+)\\)',path.read_text())] if target and not target.startswith(('http://','https://','mailto:')) and not (path.parent/target).resolve().exists()]; assert not broken,broken; print('local links ok')\",git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md,git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+          stop_if: "任何必要事实无法由 T001 仓库证据确认。,完成内容需要披露被禁止的 URL、账户、支付、税务、身份、供应商或活跃实验细节。,任何必要改动超出三个 allowed_files。,Worker 写入前，allowed_files 相对 T001 基线出现并行修改。,事实、隐私、元数据、链接或 diff 验证连续失败两次。"
+      subgoal_contract: null
+      parallel_safety:
+        safe: false
+        reason: "三个文件共同构成单一内容包且存在预存修改；仅允许一个 Worker 顺序写入，禁止并行 Worker。"
+      blocked_tasks: []
+      missing_evidence: []
+      required_board_updates:
+        - "将本收据写入 T002.receipt，并把 T002.status 更新为 done。"
+        - "将 active_task 更新为 T003，并把 T003.status 更新为 active。"
+        - "T003 必须采用本收据中的冻结事实、主标题、核心叙事、元数据、七问测试及 worker_package，不得自行扩大披露或文件范围。"
+  - id: T003
+    type: worker
+    assignee: Worker
+    status: blocked
+    reasoning_hint: medium
+    objective: "Using T001 evidence and T002's frozen specification, complete the mother draft, WeChat and Zhihu release materials, eight-page Xiaohongshu script and caption, pre-publication human checklist, and todo Review as one coherent package."
+    inputs:
+      - "T001 receipt"
+      - "T002 receipt"
+      - "Existing content assets in the three allowed files"
+    constraints:
+      - "Preserve the existing single-source model: publish-pack.md references source.md and does not duplicate the full article."
+      - "Write the mother draft in first person and approximately 1800–2500 Chinese characters."
+      - "Keep status Draft, human_approved false, and all approval fields N/A."
+      - "Do not expose any fact prohibited by the user plan."
+      - "Do not stage, commit, push, publish, generate images, or touch platform accounts."
+    expected_output:
+      - "Complete source.md"
+      - "Complete three-platform publish-pack.md"
+      - "Todo task and Review"
+      - "Verification results"
+    allowed_files:
+      - "content/topics/CNT-001-project-origin/source.md"
+      - "content/topics/CNT-001-project-origin/publish-pack.md"
+      - "todo.md"
+    verify:
+      - 'python3 -c "from pathlib import Path; import re; s=Path(\"content/topics/CNT-001-project-origin/source.md\").read_text(); p=Path(\"content/topics/CNT-001-project-origin/publish-pack.md\").read_text(); fm=lambda x:{m.group(1):m.group(2).strip() for m in re.finditer(r\"^([a-z_]+):\s*(.*)$\",x.split(\"---\",2)[1],re.M)}; a,b=fm(s),fm(p); keys=[\"content_id\",\"period\",\"status\",\"business_stage\",\"core_question\",\"observation_window_end\",\"release_after\",\"disclosure\"]; assert all(a.get(k)==b.get(k) for k in keys),(a,b); assert a[\"content_id\"]==\"CNT-001\"; assert a[\"period\"]==\"2026-07-11/2026-07-20\"; assert a[\"status\"]==\"Draft\"; assert a[\"observation_window_end\"]==\"N/A\"; assert a[\"release_after\"]==\"2026-07-20\"; assert re.search(r\"^human_approved:\s*false$\",p,re.M); body=s.split(\"---\",2)[2]; count=sum(\"\u4e00\"<=c<=\"\u9fff\" for c in body); assert 1800<=count<=2500,count; rows=[line for line in p.splitlines() if re.match(r\"^\|\s*[1-8]\s*\|\",line)]; assert len(rows)==8,len(rows); print({\"chinese_chars\":count,\"xiaohongshu_pages\":len(rows)})"'
+      - '! rg -n "https://www\.teepublic\.com/|\b1/10\b|\bPending\b|Payoneer[[:space:]]+Active|api[_-]?key|access[_-]?token|client[_-]?secret|\b1[3-9][0-9]{9}\b|\b[0-9]{17}[0-9Xx]\b" content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md'
+      - 'python3 -c "from pathlib import Path; import re; paths=[Path(\"content/topics/CNT-001-project-origin/source.md\"),Path(\"content/topics/CNT-001-project-origin/publish-pack.md\")]; broken=[(str(path),target) for path in paths for target in [m.group(1).strip(\"<>\").split(\"#\",1)[0] for m in re.finditer(r\"(?<!!)\[[^\]]*\]\((<[^>]+>|[^)\s]+)\)\",path.read_text())] if target and not target.startswith((\"http://\",\"https://\",\"mailto:\")) and not (path.parent/target).resolve().exists()]; assert not broken,broken; print(\"local links ok\")"'
+      - "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+      - "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+    stop_if:
+      - "Any required fact cannot be confirmed from repository evidence."
+      - "Completing the article requires exposing a prohibited URL, account, payment, tax, identity, supplier, or active-experiment detail."
+      - "Any required change falls outside allowed_files."
+      - "Allowed-file hashes differ from the T001 baseline before Worker writes because of parallel edits."
+      - "Verification fails twice for fact, privacy, metadata, link, or diff checks."
+    receipt:
+      result: blocked
+      changed_files: []
+      commands:
+        - "rg -n -A220 -B20 'id: T003|T001|T002|seven|七个|selected title|我决定用30天' docs/goals/cnt-001-ip-launch/state.yaml"
+        - "git status --short -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+        - "shasum -a 256 content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+        - "git diff --stat -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+        - "git diff --numstat -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+      summary: "写入前基线检查发现允许文件已相对 T001 记录发生变化：T001 记录为 152 insertions/44 deletions，当前为 153 insertions/44 deletions。依据 T003 stop_if 立即停止，未编辑任何文件，也未执行写后验证。需 PM 核查并行改动并重新冻结基线后再派发。"
+      remaining_blockers:
+        - "Allowed-file diff changed from T001 baseline before Worker writes (152/44 -> 153/44)."
+      verification_attempts: 0
+      stopped_because: "T003 stop_if: Allowed-file hashes/diff differ from the T001 baseline before Worker writes because of parallel edits."
+  - id: T006
+    type: worker
+    assignee: Worker
+    status: blocked
+    reasoning_hint: medium
+    objective: "Recover T003 after the PM inspected and preserved a one-line concurrent todo.md edit, then complete the same frozen CNT-001 content package against the refreshed baseline."
+    inputs:
+      - "T001 receipt"
+      - "T002 receipt"
+      - "T003 blocked receipt"
+      - "Refreshed allowed-file baseline recorded below"
+    constraints:
+      - "Preserve the full refreshed baseline, including the concurrent todo.md line; do not revert or rewrite unrelated todo history."
+      - "Use T002's frozen public facts, prohibited facts, selected title, core narrative, metadata, and seven-question reader test."
+      - "Preserve the single-source model: publish-pack.md references source.md and does not duplicate the full article."
+      - "Write the mother draft in first person and approximately 1800–2500 Chinese characters."
+      - "Keep status Draft, human_approved false, and all approval fields N/A."
+      - "Do not stage, commit, push, publish, generate images, or touch platform accounts."
+      - "Refreshed hashes: source.md=b823b29ad9ee94bfe23868b29930d8bcbd6a6f45f31185551a9c86bf9a63bc8a; publish-pack.md=aacf0093995e5afbc13e617fd02767192432056b31699b5f4359711d82439514; todo.md=b4f3c14bcb9c77a87c6b72b9213153a086d8e28da000c3476b89240cdf536d86; numstat=153 insertions/44 deletions."
+    expected_output:
+      - "Complete source.md"
+      - "Complete three-platform publish-pack.md"
+      - "Todo task and Review appended without disturbing existing history"
+      - "All T003 verification results"
+    allowed_files:
+      - "content/topics/CNT-001-project-origin/source.md"
+      - "content/topics/CNT-001-project-origin/publish-pack.md"
+      - "todo.md"
+    verify:
+      - "Execute all five T003 verify commands unchanged and record their results."
+    stop_if:
+      - "Any required fact cannot be confirmed from repository evidence."
+      - "Any prohibited disclosure or out-of-scope file becomes necessary."
+      - "Allowed-file hashes differ from the refreshed baseline before Worker writes."
+      - "Verification fails twice for fact, privacy, metadata, link, or diff checks."
+    receipt:
+      result: blocked
+      changed_files: []
+      commands:
+        - "rg -n -A120 -B10 'id: T006' docs/goals/cnt-001-ip-launch/state.yaml"
+        - "shasum -a 256 content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+        - "git diff --numstat -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+      summary: "写入前再次发现并行修改，依 T006 stop_if 立即停止。source.md 与 publish-pack.md 哈希仍匹配刷新基线；todo.md 已从批准的 b4f3c14b… 变为 2624cfda…，三文件 numstat 也从 153/44 变为 155/44。未编辑文件，未执行写后验证。"
+      remaining_blockers:
+        - "todo.md changed after the PM refreshed T006 baseline (hash b4f3c14b… -> 2624cfda…; numstat 153/44 -> 155/44)."
+      verification_attempts: 0
+      stopped_because: "T006 stop_if: Allowed-file hashes differ from the refreshed baseline before Worker writes."
+  - id: T007
+    type: worker
+    assignee: Worker
+    status: done
+    reasoning_hint: medium
+    objective: "Complete the frozen CNT-001 mother draft and three-platform publish package while isolating the concurrently edited todo.md into a later append-only task."
+    inputs:
+      - "T001 and T002 receipts"
+      - "T003 and T006 blocked receipts"
+      - "Stable source.md and publish-pack.md baseline hashes"
+    constraints:
+      - "Use T002's frozen public facts, prohibited facts, selected title, core narrative, metadata, and seven-question reader test."
+      - "Preserve the single-source model and first-person 1800–2500 Chinese-character mother draft."
+      - "Keep status Draft, human_approved false, and all approval fields N/A."
+      - "Do not edit todo.md in this slice."
+      - "Do not stage, commit, push, publish, generate images, or touch platform accounts."
+      - "Stable baseline hashes: source.md=b823b29ad9ee94bfe23868b29930d8bcbd6a6f45f31185551a9c86bf9a63bc8a; publish-pack.md=aacf0093995e5afbc13e617fd02767192432056b31699b5f4359711d82439514."
+    expected_output:
+      - "Complete source.md"
+      - "Complete three-platform publish-pack.md"
+      - "Verification results for the two content files"
+    allowed_files:
+      - "content/topics/CNT-001-project-origin/source.md"
+      - "content/topics/CNT-001-project-origin/publish-pack.md"
+    verify:
+      - 'python3 -c "from pathlib import Path; import re; s=Path(\"content/topics/CNT-001-project-origin/source.md\").read_text(); p=Path(\"content/topics/CNT-001-project-origin/publish-pack.md\").read_text(); fm=lambda x:{m.group(1):m.group(2).strip() for m in re.finditer(r\"^([a-z_]+):\s*(.*)$\",x.split(\"---\",2)[1],re.M)}; a,b=fm(s),fm(p); keys=[\"content_id\",\"period\",\"status\",\"business_stage\",\"core_question\",\"observation_window_end\",\"release_after\",\"disclosure\"]; assert all(a.get(k)==b.get(k) for k in keys),(a,b); assert a[\"content_id\"]==\"CNT-001\"; assert a[\"period\"]==\"2026-07-11/2026-07-20\"; assert a[\"status\"]==\"Draft\"; assert a[\"observation_window_end\"]==\"N/A\"; assert a[\"release_after\"]==\"2026-07-20\"; assert re.search(r\"^human_approved:\s*false$\",p,re.M); body=s.split(\"---\",2)[2]; count=sum(\"\u4e00\"<=c<=\"\u9fff\" for c in body); assert 1800<=count<=2500,count; rows=[line for line in p.splitlines() if re.match(r\"^\|\s*[1-8]\s*\|\",line)]; assert len(rows)==8,len(rows); print({\"chinese_chars\":count,\"xiaohongshu_pages\":len(rows)})"'
+      - '! rg -n "https://www\.teepublic\.com/|\b1/10\b|\bPending\b|Payoneer[[:space:]]+Active|api[_-]?key|access[_-]?token|client[_-]?secret|\b1[3-9][0-9]{9}\b|\b[0-9]{17}[0-9Xx]\b" content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md'
+      - 'python3 -c "from pathlib import Path; import re; paths=[Path(\"content/topics/CNT-001-project-origin/source.md\"),Path(\"content/topics/CNT-001-project-origin/publish-pack.md\")]; broken=[(str(path),target) for path in paths for target in [m.group(1).strip(\"<>\").split(\"#\",1)[0] for m in re.finditer(r\"(?<!!)\[[^\]]*\]\((<[^>]+>|[^)\s]+)\)\",path.read_text())] if target and not target.startswith((\"http://\",\"https://\",\"mailto:\")) and not (path.parent/target).resolve().exists()]; assert not broken,broken; print(\"local links ok\")"'
+      - "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+      - "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+    stop_if:
+      - "A required fact cannot be confirmed or requires prohibited disclosure."
+      - "A necessary change falls outside the two allowed files."
+      - "Either content-file hash changes before Worker writes."
+      - "Verification fails twice."
+    receipt:
+      result: done
+      changed_files:
+        - content/topics/CNT-001-project-origin/source.md
+        - content/topics/CNT-001-project-origin/publish-pack.md
+      commands:
+        - cmd: "T007 metadata, approval, character-count, and Xiaohongshu page-count verification"
+          status: pass
+          output: "chinese_chars=1821; xiaohongshu_pages=8"
+        - cmd: "T007 prohibited-disclosure rg verification"
+          status: pass
+          output: "No matches"
+        - cmd: "T007 local Markdown links verification"
+          status: pass
+          output: "local links ok"
+        - cmd: "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+          status: pass
+          output: "No errors"
+        - cmd: "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+          status: pass
+          output: "Diff generated and reviewed"
+      summary: "完成第一人称母稿及三平台发布包。主标题、元数据、计划日期和审批字段均按冻结规格收口；保留单一正文源，补齐公众号、知乎、8页小红书脚本、配套文案与人工检查清单。已清除禁止披露的账户、支付状态、精确进度和活跃实验细节，并明确首件上线仅证明人工发布链路。未编辑 todo.md 或其他文件，未执行发布、提交或平台操作。五项验证全部通过。"
+      remaining_blockers: []
+      verification_attempts: 1
+      stopped_because: null
+  - id: T008
+    type: worker
+    assignee: Worker
+    status: done
+    reasoning_hint: medium
+    objective: "Append the CNT-001 Goal task record and Review to todo.md after T007, preserving every concurrent edit and avoiding any content-file changes."
+    inputs:
+      - "T007 receipt"
+      - "Current todo.md at write time"
+    constraints:
+      - "Append a concise completed task section and Review; preserve all existing todo.md text verbatim."
+      - "Record Draft, human_approved false, no publication, no Git submission, disclosure cleanup, and verification outcome."
+      - "Do not edit source.md, publish-pack.md, state.yaml, or any other file."
+    expected_output:
+      - "Todo task and Review appended"
+      - "git diff --check result"
+    allowed_files:
+      - "todo.md"
+    verify:
+      - "git diff --check -- todo.md"
+      - "git diff -- todo.md"
+    stop_if:
+      - "Appending requires rewriting or deleting concurrent todo.md content."
+      - "Any change outside todo.md becomes necessary."
+      - "git diff --check fails twice."
+    receipt:
+      result: done
+      changed_files:
+        - todo.md
+      commands:
+        - cmd: "git diff --check -- todo.md"
+          status: pass
+          output: "No errors"
+        - cmd: "git diff -- todo.md"
+          status: pass
+          output: "Append-only CNT-001 task and Review diff generated and reviewed"
+      summary: "已在 todo.md 末尾追加 CNT-001 Goal 内容包任务与 Review，完整保留原有及并发内容。记录了 Draft、human_approved false、批准字段 N/A、披露清理、T007 五项验证通过，以及未发布、未生成图片、未操作平台账户、未执行 Git stage/commit/push。未修改内容文件、state.yaml 或其他文件。"
+      remaining_blockers: []
+      verification_attempts: 1
+      stopped_because: null
+  - id: T004
+    type: judge
+    assignee: Judge
+    status: done
+    reasoning_hint: high
+    objective: "Audit T003 for factual accuracy, privacy, intellectual property, reader comprehension, narrative quality, disclosure safety, metadata consistency, and readiness for human final review."
+    inputs:
+      - "T001–T003 receipts"
+      - "Final T003 diff and verification output"
+    constraints:
+      - "Read-only; do not implement."
+      - "Run the seven-question unfamiliar-reader test from the Goal Oracle."
+      - "Reject any claim that equates first publication with validated demand."
+      - "If revisions are needed, constrain them to the three allowed files and state exact acceptance checks."
+    expected_output:
+      - "pass | revise | blocked"
+      - "Seven-question reader test"
+      - "Fact, privacy, IP, disclosure, and metadata findings"
+      - "Exact bounded revision requirements, if any"
+    receipt:
+      result: done
+      decision: rejected
+      full_outcome_complete: false
+      rationale: "标题、篇幅、三平台材料、审批状态、元数据、八页脚本、链接和 diff 校验均通过，七问主体也可回答。当前仍有披露缺口：母稿及发布包直接链接实验日志，该日志包含被冻结禁止公开的商品 URL、精确主题、账户及收款状态；正文也未明确说明公开披露边界。需完成一次小范围修订后复审。"
+      evidence:
+        - finding: pass
+          detail: "主标题为‘我决定用30天，跑通第一笔真实跨境订单’；第一人称母稿1821个中文字符。"
+        - finding: pass
+          detail: "公众号、知乎材料齐备；小红书恰好8页并含配套文案；发布前人工检查清单共12项。"
+        - finding: pass
+          detail: "两文件共享元数据一致：Draft、observation_window_end=N/A、release_after=2026-07-20；human_approved=false，三个批准字段均为N/A。"
+        - finding: pass
+          detail: "七问中的作者与项目、启动动机、30天目标及失败判据、主辅链路、路线调整、人机分工、已验证与未验证、原创边界和后续行动均可从母稿复述。"
+        - finding: pass
+          detail: "首件上线被限定为人工发布链路跑通，明确不证明需求、曝光、订单或持续收入。禁止词扫描、相对链接检查和git diff --check均通过。"
+        - finding: revise
+          detail: "source.md与publish-pack.md的dynamic_sources以及母稿文末直接链接docs/04-experiment-log.md；目标文件包含商品URL、精确商品主题、账户分类、Payoneer状态和精确进度，构成间接披露。"
+        - finding: revise
+          detail: "母稿详细说明原创边界，但未明确写出商品链接、精确关键词、细分市场、实时进度、账户和收款信息暂不公开。"
+      worker_package:
+        objective: "删除面向读者的实验日志直链，并在母稿与小红书配套文案中补充明确的公开披露边界；保留首件上线的高层事实、现有叙事和八页结构，同时在todo.md追加修订Review。"
+        allowed_files:
+          - content/topics/CNT-001-project-origin/source.md
+          - content/topics/CNT-001-project-origin/publish-pack.md
+          - todo.md
+        exact_corrections:
+          - "删除source.md和publish-pack.md中指向docs/04-experiment-log.md的公开URL；内部证据标识可保留，但不得形成读者可点击直链。"
+          - "在source.md明确说明：本文仅披露首件上线这一高层事实，商品链接、精确关键词、细分市场、实时进度、账户和收款信息暂不公开。"
+          - "在小红书配套文案加入等价的简短披露边界，不增加第9页。"
+          - "在todo.md末尾追加修订及验证Review，不改写既有记录。"
+        verify:
+          - "重复T007的元数据、字符数、8页、禁止披露、相对链接及git diff校验。"
+          - "! rg -n \"url:.*docs/04-experiment-log\\.md|\\]\\([^)]*docs/04-experiment-log\\.md\" content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+          - "rg -n \"商品链接.*精确关键词.*细分市场.*实时进度.*账户.*收款\" content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+          - "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+          - "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+        stop_if:
+          - "修订需要披露任何冻结禁止事实。"
+          - "需要修改allowed_files之外的文件。"
+          - "三份允许文件在写入前再次发生并行变化。"
+          - "任一验证连续失败两次。"
+      subgoal_contract: null
+      parallel_safety:
+        safe: false
+        reason: "正文、平台适配材料和Review共同构成一次披露修订，应由单一Worker顺序完成。"
+      blocked_tasks: []
+      missing_evidence: []
+      required_board_updates:
+        - "将本收据写入T004.receipt，并将T004.status更新为done。"
+        - "将active_task更新为T005，并将T005.status更新为active。"
+        - "T005仅执行worker_package中的明确修订；完成后进入T999最终审计。"
+  - id: T005
+    type: worker
+    assignee: Worker
+    status: done
+    reasoning_hint: medium
+    objective: "Delete reader-facing Experiment Log links, add the explicit disclosure boundary to the mother draft and Xiaohongshu caption, and append a revision Review to todo.md."
+    inputs:
+      - "T004 receipt"
+    constraints:
+      - "Delete public URLs to docs/04-experiment-log.md while retaining non-clickable internal evidence identifiers where useful."
+      - "State that only the high-level first-product publication is disclosed; product links, exact keywords, niche, real-time progress, account details, and payout information remain unpublished."
+      - "Add an equivalent short boundary to the Xiaohongshu caption without adding a ninth page."
+      - "Append the revision Review to todo.md without rewriting existing records."
+      - "Do not introduce new scope, facts, or platform assets."
+      - "Keep Draft and human_approved false."
+      - "Do not stage, commit, push, publish, generate images, or touch platform accounts."
+    expected_output:
+      - "Resolved T004 findings or explicit no-op receipt"
+      - "Verification results"
+    allowed_files:
+      - "content/topics/CNT-001-project-origin/source.md"
+      - "content/topics/CNT-001-project-origin/publish-pack.md"
+      - "todo.md"
+    verify:
+      - "Repeat all five T007 verify commands."
+      - '! rg -n "url:.*docs/04-experiment-log\.md|\]\([^)]*docs/04-experiment-log\.md" content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md'
+      - 'rg -n "商品链接.*精确关键词.*细分市场.*实时进度.*账户.*收款" content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md'
+      - "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+      - "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+    stop_if:
+      - "The revision would disclose any frozen prohibited fact."
+      - "A change outside allowed_files is required."
+      - "Allowed files change in parallel before Worker writes."
+      - "Any verification fails twice."
+    receipt:
+      result: done
+      changed_files:
+        - content/topics/CNT-001-project-origin/source.md
+        - content/topics/CNT-001-project-origin/publish-pack.md
+        - todo.md
+      commands:
+        - cmd: "T007 metadata, approval, character-count, and Xiaohongshu page-count verification"
+          status: pass
+          output: "chinese_chars=1856; xiaohongshu_pages=8"
+        - cmd: "T007 prohibited-disclosure rg verification"
+          status: pass
+          output: "No matches"
+        - cmd: "T007 local Markdown links verification"
+          status: pass
+          output: "local links ok"
+        - cmd: "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+          status: pass
+          output: "No errors"
+        - cmd: "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+          status: pass
+          output: "Diff generated and reviewed"
+        - cmd: "! rg -n reader-facing Experiment Log URL scan"
+          status: pass
+          output: "No reader-facing Experiment Log URLs found"
+        - cmd: "rg -n explicit disclosure boundary scan"
+          status: pass
+          output: "Explicit disclosure boundary found in source.md and Xiaohongshu caption"
+        - cmd: "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+          status: pass
+          output: "No errors"
+        - cmd: "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+          status: pass
+          output: "Three-file diff generated and reviewed"
+      summary: "完成 T004 限定修订：删除母稿和发布包中指向 Experiment Log 的公开 URL，保留内部 evidence_refs；在母稿与小红书配套文案明确只披露首件商品发布的高层事实，商品链接、精确关键词、细分市场、实时进度、账户和收款信息不公开；todo.md 仅追加修订 Review。内容仍为 Draft、human_approved false、批准字段 N/A，8 页结构不变。全部九项验证通过，未执行发布、图片、账户或 Git 提交操作。"
+      remaining_blockers: []
+      verification_attempts: 1
+      stopped_because: null
+  - id: T999
+    type: judge
+    assignee: Judge
+    status: done
+    reasoning_hint: high
+    objective: "Perform the final Goal Oracle audit and decide whether CNT-001 is ready to hand to the user for human final review and immediate manual publication."
+    inputs:
+      - "All receipts through T010, including blocked-task replacements and T997 pre-final audit"
+      - "Final source.md and publish-pack.md"
+      - "Final verification output"
+      - "Final dirty diff compared with T001 baseline"
+    constraints:
+      - "Read-only; do not implement."
+      - "Reject completion if any required Worker task lacks a receipt or any required validation is stale or failing."
+      - "Confirm only Goal-generated changes in the three allowed files; ignore but preserve unrelated pre-existing worktree changes."
+      - "Do not grant human approval or publish content."
+    expected_output:
+      - "complete | not_complete | blocked"
+      - "full_outcome_complete: true | false"
+      - "Final main title"
+      - "Seven-question reader test result"
+      - "Verification and disclosure evidence"
+      - "Remaining user decisions"
+      - "Confirmation that no publishing, commit, or push occurred"
+    receipt:
+      result: done
+      decision: complete
+      full_outcome_complete: true
+      rationale: "最终复核重现T997全部结果，三个内容文件未发生后续变化，只有Goal board控制状态更新。母稿、三平台发布包、七问、审批闸门、隐私/IP边界及全部链接验证通过；唯一外部读者目标仍是安全的TeePublic通用手册。原始成果已可交给用户进行人工终审、批准和手工发布。"
+      evidence:
+        - finding: pass
+          detail: "最终主标题为‘我决定用30天，跑通第一笔真实跨境订单’；第一人称母稿1819个中文字符。"
+        - finding: pass
+          detail: "七问全部通过：作者与项目、启动原因、30天目标及失败判据、主辅链路与调整原因、人机分工、已验证与未验证、原创及公开边界和后续行动均可明确复述。"
+        - finding: pass
+          detail: "公众号、知乎材料完整；小红书恰好8页并含配套文案；发布前人工检查清单共13项。"
+        - finding: pass
+          detail: "共享元数据一致：Draft、period=2026-07-11/2026-07-20、observation_window_end=N/A、release_after=2026-07-20、disclosure=Public；human_approved=false，批准字段均为N/A。"
+        - finding: pass
+          detail: "首件上线仅证明人工发布链路完成，没有被写成需求、曝光、订单或收入验证；账户、收款、精确关键词、细分市场和实时进度均未披露。"
+        - finding: pass
+          detail: "原创边界、AI与人的判断边界完整；未出现角色、名称、Logo、截图、台词、名人肖像或可识别官方视觉的使用建议。"
+        - finding: pass
+          detail: "唯一外部读者链接指向TeePublic通用平台规则及SOP，不含本项目当前账户、支付、精确活跃实验或供应商状态；其余链接均为有效的本地source.md工作流引用。"
+        - finding: pass
+          detail: "直接禁止披露、Experiment Log、平台调研、CJ试点及仓库根URL扫描均无匹配；本地链接和git diff --check通过。"
+        - finding: pass
+          detail: "Goal产品改动仍仅涉及source.md、publish-pack.md和todo.md，均未暂存；并发无关修改保持原状。todo.md包含四段最终Review。"
+        - finding: pass
+          detail: "全部Worker收据确认未发布、未生成图片、未操作平台账户，也未stage、commit或push。T997后内容结构、计数、链接集合和验证结果保持不变。"
+        - finding: pass
+          detail: "剩余用户决策仅为人工终审、将审批字段改为真实批准信息，以及执行手工发布。"
+      subgoal_contract: null
+      parallel_safety: null
+      blocked_tasks: []
+      missing_evidence: []
+      required_board_updates:
+        - "将本收据写入T999.receipt并将T999.status更新为done。"
+        - "将goal.status更新为done，并清空active_task。"
+        - "不得代替用户设置human_approved、填写批准字段或执行发布。"
+  - id: T009
+    type: worker
+    assignee: Worker
+    status: done
+    reasoning_hint: medium
+    objective: "Remove the remaining reader-facing internal links that expose restricted account or active-supply status, strengthen the clickable-evidence checklist, and append a final link-cleanup Review."
+    inputs:
+      - "T999 not-complete receipt"
+      - "Current source.md, publish-pack.md, and todo.md"
+    constraints:
+      - "Remove GitHub links to docs/08-platform-research-2026-07.md and cjdropshipping/docs/10-cj-ebay-china-pilot.md from both content files."
+      - "Retain internal evidence identifiers only as non-clickable references; use official platform-rule links only if already evidenced and necessary."
+      - "Add one human checklist item: every reader-clickable evidence page must be free of frozen account, payout, and active-experiment details."
+      - "Append a concise link-cleanup Review to todo.md without rewriting existing content."
+      - "Keep Draft, human_approved false, approval N/A, and all prior disclosure boundaries."
+      - "No stage, commit, push, publish, image generation, or platform-account action."
+      - "Dispatch baseline hashes: source.md=b69ce3fd96fd485381dd64586f9b789c2a9b9c6e25c158c273128d331725686b; publish-pack.md=bde14383ef9728a991d000d7f3e8220ddc785e010896e483c71e4e16b8691fac; todo.md=d3144d852b019796ca7c2d52695d0f04125eb72ce5f980b36119b89c0cece145."
+    expected_output:
+      - "Restricted internal reader links removed"
+      - "Checklist strengthened"
+      - "Todo Review appended"
+      - "All T005 and T009 validations passing"
+    allowed_files:
+      - "content/topics/CNT-001-project-origin/source.md"
+      - "content/topics/CNT-001-project-origin/publish-pack.md"
+      - "todo.md"
+    verify:
+      - "Repeat all T005 validations."
+      - '! rg -n "github\.com/yangchao228/ai-commerce-os/blob/main/(docs/08-platform-research-2026-07|cjdropshipping/docs/10-cj-ebay-china-pilot)\.md" content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md'
+      - "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+      - "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+    stop_if:
+      - "The revision requires a prohibited fact or file outside allowed_files."
+      - "Allowed files change after the dispatch baseline and before Worker writes."
+      - "A disclosure, link, or diff validation fails twice."
+    receipt:
+      result: done
+      changed_files:
+        - content/topics/CNT-001-project-origin/source.md
+        - content/topics/CNT-001-project-origin/publish-pack.md
+        - todo.md
+      commands:
+        - cmd: "T007 metadata, approval, character-count, and Xiaohongshu page-count verification"
+          status: pass
+          output: "chinese_chars=1823; xiaohongshu_pages=8"
+        - cmd: "T007 prohibited-disclosure rg verification"
+          status: pass
+          output: "No matches"
+        - cmd: "T007 local Markdown links verification"
+          status: pass
+          output: "local links ok"
+        - cmd: "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+          status: pass
+          output: "No errors"
+        - cmd: "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+          status: pass
+          output: "Diff generated and reviewed"
+        - cmd: "Experiment Log reader URL scan"
+          status: pass
+          output: "No reader-facing Experiment Log URLs found"
+        - cmd: "explicit disclosure boundary scan"
+          status: pass
+          output: "Explicit disclosure boundary found in source.md and Xiaohongshu caption"
+        - cmd: "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+          status: pass
+          output: "No errors"
+        - cmd: "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+          status: pass
+          output: "Three-file diff generated and reviewed"
+        - cmd: "restricted platform-research and CJ-pilot GitHub link scan"
+          status: pass
+          output: "No restricted platform-research or CJ-pilot GitHub links found"
+        - cmd: "reader-clickable evidence checklist scan"
+          status: pass
+          output: "Exactly one checklist item found at line 113"
+        - cmd: "T009 final git diff checks for all three allowed files"
+          status: pass
+          output: "git diff --check passed; full diff generated and reviewed"
+      summary: "完成最终间接链接清理：移除两份内容中指向平台调研和 CJ 试点内部文档的 GitHub 链接，保留非点击 evidence_refs；人工清单恰好新增一条读者可点击证据页披露检查；todo.md 仅追加清理 Review。既有披露声明、元数据、Draft、human_approved false、批准字段 N/A 和 8 页结构保持不变。全部 T005 与 T009 验证通过，未执行发布、图片、账户或 Git 提交操作。"
+      remaining_blockers: []
+      verification_attempts: 1
+      stopped_because: null
+  - id: T998
+    type: judge
+    assignee: Judge
+    status: done
+    reasoning_hint: high
+    objective: "Re-run the complete Goal Oracle after T009 and decide final completion."
+    inputs:
+      - "All prior receipts, including T999 and T009"
+      - "Final three allowed files and full verification output"
+    constraints:
+      - "Read-only; do not implement."
+      - "Audit every reader-clickable link for indirect disclosure, not just literal forbidden text."
+      - "Set full_outcome_complete true only if the complete original owner outcome is ready for human final review."
+      - "Do not grant human approval or publish."
+    expected_output:
+      - "complete | not_complete"
+      - "full_outcome_complete true | false"
+      - "Final title and seven-question result"
+      - "Verification, disclosure, scope, and remaining-user-decision evidence"
+    receipt:
+      result: done
+      decision: not_complete
+      full_outcome_complete: false
+      rationale: "正文、七问、三平台包、元数据及验证均通过。TeePublic手册链接只呈现通用平台规则和实验方法，没有披露当前账户结果。项目仓库根链接仍不安全：其README直接公开eBay与Payoneer链路状态、CJ供应链Gate和TeePublic当前实验状态，与正文声明的账户、收款及活跃实验细节不公开冲突。仅需移除这一链接后终审。"
+      evidence:
+        - finding: pass
+          detail: "主标题为‘我决定用30天，跑通第一笔真实跨境订单’；第一人称母稿1823个中文字符。"
+        - finding: pass
+          detail: "七个冻结问题均可回答；首件上线明确不等于需求、曝光、订单或收入得到验证。"
+        - finding: pass
+          detail: "公众号、知乎、8页小红书脚本及配套文案齐备；发布前人工清单共13项，含读者可点击证据页检查。"
+        - finding: pass
+          detail: "共享元数据一致：Draft、observation_window_end=N/A、release_after=2026-07-20；human_approved=false，批准字段均为N/A。"
+        - finding: pass
+          detail: "直接禁止披露、三类受限内部文档URL、本地链接和git diff --check均通过；diff范围仅为三个允许文件，均未暂存。"
+        - finding: pass
+          detail: "TeePublic执行手册的落地页描述通用账户分类、平台规则和实验SOP，没有写入本项目当前账户、收款结果、精确活跃商品或供应商状态。"
+        - finding: fail
+          detail: "项目仓库根链接落到README；README明确写出eBay与Payoneer账户链路已建立、CJ具体供应链Gate待验证及TeePublic实验执行状态，构成间接披露。"
+        - finding: pass
+          detail: "收据链确认未发布、未生成图片、未操作平台账户，也未stage、commit或push。"
+      worker_package:
+        objective: "移除母稿文末的项目仓库根链接，并追加最终链接清理Review。"
+        allowed_files:
+          - content/topics/CNT-001-project-origin/source.md
+          - todo.md
+        exact_corrections:
+          - "删除‘项目仓库：AI Commerce OS’读者可点击链接；不要替换为其他仓库入口。"
+          - "保留TeePublic手册链接、内部非点击evidence_refs、正文事实和全部披露声明。"
+          - "在todo.md末尾追加一条根链接清理Review，不改写既有内容。"
+        verify:
+          - "重复T009全部内容、元数据、页数、披露、链接和diff验证。"
+          - "! rg -n \"\\]\\(https://github\\.com/yangchao228/ai-commerce-os\\)$\" content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md"
+          - "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+          - "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+        stop_if:
+          - "修改需要触碰source.md和todo.md之外的文件。"
+          - "删除根链接后仍存在落到当前账户、收款或活跃实验状态页的读者链接。"
+          - "允许文件在写入前发生并行变化或验证连续失败两次。"
+      subgoal_contract: null
+      parallel_safety:
+        safe: false
+        reason: "这是最终发布包的单点披露修订，应由单一Worker完成。"
+      blocked_tasks: []
+      missing_evidence: []
+      required_board_updates:
+        - "将本收据写入T998.receipt并将T998.status更新为done。"
+        - "新增一个限定Worker任务执行上述两文件修订。"
+        - "修订完成后进行最后一次只读Judge审计；通过前不得标记Goal完成。"
+  - id: T010
+    type: worker
+    assignee: Worker
+    status: done
+    reasoning_hint: medium
+    objective: "Remove the single project-repository root link from the mother draft and append the final root-link cleanup Review."
+    inputs:
+      - "T998 not-complete receipt"
+      - "Current source.md and todo.md"
+    constraints:
+      - "Delete the reader-clickable ‘项目仓库：AI Commerce OS’ line and do not replace it with another repository link."
+      - "Preserve the TeePublic playbook link, non-clickable evidence_refs, all facts, metadata, approval state, and disclosure text."
+      - "Append one concise Review item to todo.md without rewriting existing content."
+      - "Only source.md and todo.md may change."
+      - "No stage, commit, push, publish, image generation, or platform-account action."
+      - "Dispatch hashes: source.md=3d63a24679b6eb225297c7068a69b04628073c58866f3d46664255ee79df02bb; todo.md=ea47265d080a29033a1e8b20fad10197a6fa2c5354a2237a70373e49bda6da01."
+    expected_output:
+      - "Repository root link removed"
+      - "Todo Review appended"
+      - "All T009 and root-link validations passing"
+    allowed_files:
+      - "content/topics/CNT-001-project-origin/source.md"
+      - "todo.md"
+    verify:
+      - "Repeat all T009 validations."
+      - '! rg -n "\]\(https://github\.com/yangchao228/ai-commerce-os\)$" content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md'
+      - "git diff --check -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+      - "git diff -- content/topics/CNT-001-project-origin/source.md content/topics/CNT-001-project-origin/publish-pack.md todo.md"
+    stop_if:
+      - "A required change touches a file outside source.md and todo.md."
+      - "Any reader link still lands on a page with current account, payout, or active-experiment state."
+      - "Either allowed file changes after dispatch and before writing, or a validation fails twice."
+    receipt:
+      result: done
+      changed_files:
+        - content/topics/CNT-001-project-origin/source.md
+        - todo.md
+      commands:
+        - cmd: "T007 metadata, approval, character-count, and Xiaohongshu page-count verification"
+          status: pass
+          output: "chinese_chars=1819; xiaohongshu_pages=8"
+        - cmd: "T007 prohibited-disclosure rg verification"
+          status: pass
+          output: "No matches"
+        - cmd: "T007 local Markdown links verification"
+          status: pass
+          output: "local links ok"
+        - cmd: "git diff --check -- content topics"
+          status: pass
+          output: "No errors"
+        - cmd: "content diff review"
+          status: pass
+          output: "Diff generated and reviewed"
+        - cmd: "Experiment Log URL scan"
+          status: pass
+          output: "No reader-facing Experiment Log URLs found"
+        - cmd: "disclosure boundary scan"
+          status: pass
+          output: "Disclosure boundary found in source.md and Xiaohongshu caption"
+        - cmd: "restricted internal GitHub link scan"
+          status: pass
+          output: "No restricted internal GitHub links found"
+        - cmd: "repository root-link scan"
+          status: pass
+          output: "No repository root link found"
+        - cmd: "git diff --check -- all three allowed files"
+          status: pass
+          output: "No errors"
+        - cmd: "full three-file diff review"
+          status: pass
+          output: "Full three-file diff generated and reviewed"
+        - cmd: "shasum -a 256 content/topics/CNT-001-project-origin/publish-pack.md"
+          status: pass
+          output: "e9b9d8d1ee5088f026507e7f76c5235b96adae6fb1fda88b901d3e9c6b682b8b; unchanged from dispatch"
+      summary: "已删除 source.md 中唯一的 AI Commerce OS 仓库根链接，未替换为其他仓库链接；todo.md 末尾仅追加一条根链接清理 Review。其他链接、证据标识、事实、元数据、披露边界及审批状态均保持不变，publish-pack.md 哈希与派发时一致。全部 T009 继承验证、根链接扫描和最终 diff 检查通过。未执行发布、图片、账户或 Git 提交操作。"
+      remaining_blockers: []
+      verification_attempts: 1
+      stopped_because: null
+  - id: T997
+    type: judge
+    assignee: Judge
+    status: done
+    reasoning_hint: high
+    objective: "Perform the definitive final Goal Oracle after T010 and decide completion."
+    inputs:
+      - "All receipts through T010"
+      - "Final source.md, publish-pack.md, todo.md, and validation output"
+    constraints:
+      - "Read-only; do not implement."
+      - "Audit all remaining reader-clickable links and the full original owner outcome."
+      - "Set full_outcome_complete true only when ready for user human final review."
+      - "Do not approve or publish on the user's behalf."
+    expected_output:
+      - "complete | not_complete"
+      - "full_outcome_complete true | false"
+      - "Final title, seven-question result, proof, and remaining user decisions"
+    receipt:
+      result: done
+      decision: complete
+      full_outcome_complete: true
+      rationale: "原始内容目标已完整实现：母稿、三平台发布包、七问、审批闸门和披露边界全部通过当前验证。唯一外部读者链接落到TeePublic通用规则手册，不含本项目当前账户、收款、精确活跃实验或供应商状态。Goal改动限于三个允许文件；其他并发工作区修改保持原状。内容已可交给用户终审、批准并手工发布。"
+      evidence:
+        - finding: pass
+          detail: "主标题为‘我决定用30天，跑通第一笔真实跨境订单’；第一人称母稿1819个中文字符。"
+        - finding: pass
+          detail: "七问全部可复述：作者与AI Commerce OS、启动动机、30天目标及失败判据、主辅链路与调整原因、人机分工、已验证与未验证、原创和公开边界及后续行动。"
+        - finding: pass
+          detail: "公众号、知乎材料齐备；小红书恰好8页并含配套文案；发布前人工检查清单共13项。"
+        - finding: pass
+          detail: "两文件共享元数据一致：Draft、period=2026-07-11/2026-07-20、observation_window_end=N/A、release_after=2026-07-20、disclosure=Public；human_approved=false，批准字段均为N/A。"
+        - finding: pass
+          detail: "首件上线只证明人工发布链路跑通；需求、曝光、订单和持续收入均明确未验证。账户、收款、精确关键词、细分市场和实时进度保持不公开。"
+        - finding: pass
+          detail: "原创边界排除角色、名称、Logo、截图、台词、名人肖像及官方视觉；AI负责研究和初稿，人保留事实、路线、原创及发布判断。"
+        - finding: pass
+          detail: "唯一外部读者目标为TeePublic通用执行手册；落地页描述平台规则和通用SOP，不披露当前私人账户、支付结果、精确活跃商品或供应商状态。其余source.md链接为本地发布工作流引用。"
+        - finding: pass
+          detail: "禁止披露、受限内部URL、仓库根URL、本地链接和git diff --check均通过；Goal产品改动仅涉及source.md、publish-pack.md和todo.md，其他并发修改未被覆盖或回退。"
+        - finding: pass
+          detail: "todo.md保留内容包、披露边界、间接链接和仓库根链接清理Review。收据链确认未发布、未生成图片、未操作平台账户，也未stage、commit或push。"
+        - finding: pass
+          detail: "剩余用户决策仅为人工终审、填写批准信息及手工发布；小红书成图属于批准后的手工发布执行，不是本Goal缺口。"
+      subgoal_contract: null
+      parallel_safety: null
+      blocked_tasks: []
+      missing_evidence: []
+      required_board_updates:
+        - "将本收据写入T997.receipt并将T997.status更新为done。"
+        - "不再修改三个内容文件；激活T999进行Goal Oracle命名的最终证明。"
+        - "仅当T999复核当前状态且记录full_outcome_complete=true后，将Goal状态更新为complete。"
+checks:
+  dirty_fingerprint: "4536800cdc10d91c4cf4b171e41e1786cfe71432bd2d2421d725f8a5bda31c37"
+  last_verification:
+    result: pass
+    task: T999
+    commands:
+      - "check-goal-state.mjs: pass, no errors or warnings"
+      - "metadata, approval, 1819-character draft, 8-page script, and planned dates: pass"
+      - "direct and indirect restricted-disclosure scan: pass"
+      - "local Markdown links: pass"
+      - "git diff --check for the three allowed files: pass"
+      - "the three allowed files remain unstaged; no goal Git submission"
