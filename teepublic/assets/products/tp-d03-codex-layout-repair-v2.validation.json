@@ -1,0 +1,74 @@
+{
+  "file": "teepublic/assets/products/tp-d03-codex-layout-repair-v2.png",
+  "sha256": "b8a41bc48047e9032698a298959e423d319b6250c96b92797634083b311514e9",
+  "format": "PNG",
+  "mode": "RGBA",
+  "size_px": [
+    6000,
+    6600
+  ],
+  "dpi": [
+    299.9994,
+    299.9994
+  ],
+  "icc_profile_embedded": true,
+  "has_alpha": true,
+  "transparent_corners": true,
+  "corner_alpha": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "nontransparent_bbox": [
+    293,
+    377,
+    5708,
+    6162
+  ],
+  "nontransparent_pixel_ratio": 0.049769,
+  "opaque_pixel_ratio": 0.017713,
+  "text_safe_band_checks": {
+    "CELESTIAL_text_safe_band": {
+      "central_region": [
+        840,
+        1188,
+        5160,
+        2112
+      ],
+      "alpha_pixels_over_12": 4747,
+      "total_pixels": 3991680,
+      "occupancy_ratio": 0.00118922,
+      "pass_threshold_under_0_005": true
+    },
+    "SCRIBE_text_safe_band": {
+      "central_region": [
+        840,
+        2376,
+        5160,
+        3300
+      ],
+      "alpha_pixels_over_12": 3750,
+      "total_pixels": 3991680,
+      "occupancy_ratio": 0.00093945,
+      "pass_threshold_under_0_005": true
+    },
+    "GUILD_text_safe_band": {
+      "central_region": [
+        840,
+        4026,
+        5160,
+        4950
+      ],
+      "alpha_pixels_over_12": 1822,
+      "total_pixels": 3991680,
+      "occupancy_ratio": 0.00045645,
+      "pass_threshold_under_0_005": true
+    }
+  },
+  "result": {
+    "technical_gate": "PASS_SOURCE_COMPONENT",
+    "visual_layout_gate": "PASS_FOR_TYPESETTING",
+    "production_gate": "BLOCKED_PENDING_FONT_LICENSE_AND_FINAL_TYPESETTING"
+  }
+}

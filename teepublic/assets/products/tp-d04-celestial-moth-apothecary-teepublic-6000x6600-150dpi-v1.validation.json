@@ -1,0 +1,61 @@
+{
+  "source": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/tp-d04-celestial-moth-apothecary-local-alpha-v1.png",
+  "candidate": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/tp-d04-celestial-moth-apothecary-teepublic-6000x6600-150dpi-v1.png",
+  "kind": "teepublic",
+  "source_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      1196,
+      1315
+    ],
+    "has_alpha": true,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "has_icc_profile": true
+  },
+  "candidate_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      6000,
+      6600
+    ],
+    "has_alpha": true,
+    "dpi": [
+      150,
+      150
+    ],
+    "has_icc_profile": true
+  },
+  "print_width_in": 40.0,
+  "target_dpi": 150,
+  "candidate_effective_dpi": 150.0,
+  "source_effective_dpi": 29.9,
+  "source_detail_warning": true,
+  "technical_pass": true,
+  "fidelity_pass": true,
+  "metrics": {
+    "source_alpha_bbox_normalized": [
+      0.056856187290969896,
+      0.13840304182509505,
+      0.9439799331103679,
+      0.864638783269962
+    ],
+    "candidate_alpha_bbox_normalized": [
+      0.05483333333333333,
+      0.13666666666666666,
+      0.946,
+      0.8662121212121212
+    ],
+    "bbox_max_delta": 0.0020228539576365653,
+    "alpha_roundtrip_mae": 0.3589836845250963,
+    "black_composite_roundtrip_mae": 1.170201262340459,
+    "white_composite_roundtrip_mae": 1.09677441916655,
+    "black_composite_ahash_distance": 0,
+    "white_composite_ahash_distance": 0
+  },
+  "status": "PASS_WITH_WARNING"
+}

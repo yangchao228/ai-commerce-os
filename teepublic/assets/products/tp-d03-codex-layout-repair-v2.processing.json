@@ -1,0 +1,176 @@
+{
+  "design_id": "TP-D03",
+  "method": "codex_local_deterministic_layout_repair_v2",
+  "date": "2026-07-22",
+  "source": "teepublic/assets/products/tp-d03-chatgpt-manual-v1.png",
+  "output": "teepublic/assets/products/tp-d03-codex-layout-repair-v2.png",
+  "sha256": "b8a41bc48047e9032698a298959e423d319b6250c96b92797634083b311514e9",
+  "canvas": {
+    "width": 6000,
+    "height": 6600,
+    "dpi": 300,
+    "mode": "RGBA",
+    "icc_profile_embedded": true
+  },
+  "layout_contract": {
+    "central_text_safe_width_percent": 72,
+    "central_text_safe_x_range": [
+      840,
+      5160
+    ],
+    "bands": {
+      "band_1_CELESTIAL": {
+        "central_bbox": [
+          840,
+          1188,
+          5160,
+          2112
+        ],
+        "nontransparent_pixels": 4747,
+        "total_pixels": 3991680,
+        "occupancy_ratio": 0.00118922
+      },
+      "band_2_SCRIBE": {
+        "central_bbox": [
+          840,
+          2376,
+          5160,
+          3300
+        ],
+        "nontransparent_pixels": 3750,
+        "total_pixels": 3991680,
+        "occupancy_ratio": 0.00093945
+      },
+      "band_3_GUILD": {
+        "central_bbox": [
+          840,
+          4026,
+          5160,
+          4950
+        ],
+        "nontransparent_pixels": 1822,
+        "total_pixels": 3991680,
+        "occupancy_ratio": 0.00045645
+      }
+    },
+    "object_placements": {
+      "moon": {
+        "center": [
+          3000,
+          690
+        ],
+        "size": [
+          981,
+          650
+        ],
+        "bbox": [
+          2510,
+          365,
+          3491,
+          1015
+        ]
+      },
+      "nib": {
+        "center": [
+          3000,
+          3655
+        ],
+        "size": [
+          293,
+          650
+        ],
+        "bbox": [
+          2854,
+          3330,
+          3147,
+          3980
+        ]
+      },
+      "lantern": {
+        "center": [
+          3000,
+          5790
+        ],
+        "size": [
+          631,
+          760
+        ],
+        "bbox": [
+          2684,
+          5410,
+          3315,
+          6170
+        ]
+      }
+    },
+    "source_crop_bboxes": {
+      "moon": [
+        475,
+        14,
+        718,
+        175
+      ],
+      "nib": [
+        500,
+        396,
+        700,
+        840
+      ],
+      "lantern": [
+        495,
+        1040,
+        720,
+        1311
+      ]
+    },
+    "star_points": [
+      {
+        "x": 3000,
+        "y": 1125,
+        "outer_radius": 95,
+        "inner_radius": 25
+      },
+      {
+        "x": 630,
+        "y": 1820,
+        "outer_radius": 115,
+        "inner_radius": 30
+      },
+      {
+        "x": 5370,
+        "y": 1820,
+        "outer_radius": 115,
+        "inner_radius": 30
+      },
+      {
+        "x": 620,
+        "y": 3450,
+        "outer_radius": 95,
+        "inner_radius": 24
+      },
+      {
+        "x": 5380,
+        "y": 3450,
+        "outer_radius": 95,
+        "inner_radius": 24
+      },
+      {
+        "x": 980,
+        "y": 5220,
+        "outer_radius": 80,
+        "inner_radius": 22
+      },
+      {
+        "x": 5020,
+        "y": 5220,
+        "outer_radius": 80,
+        "inner_radius": 22
+      }
+    ]
+  },
+  "notes": [
+    "No generated text is included; final phrase requires separate licensed font typesetting.",
+    "Visual repair prioritizes three empty central text-safe bands over decorative richness.",
+    "Built-in imagegen attempt failed with a network error; this file was created locally from the rejected v1 approved symbols plus deterministic bracket/star drawing."
+  ]
+}

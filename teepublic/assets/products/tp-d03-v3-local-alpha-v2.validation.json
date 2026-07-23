@@ -1,0 +1,76 @@
+{
+  "file": "teepublic/assets/products/tp-d03-v3-local-alpha-v2.png",
+  "source": "teepublic/assets/products/tp-d03-v3.png",
+  "sha256": "2a75ecf4cd367d2c0c5036cddb9070089feb11e64c47c40ed3a2358504f9f3fe",
+  "method": "border_connected_background_plus_large_neutral_internal_component_removal",
+  "format": "PNG",
+  "mode": "RGBA",
+  "size_px": [
+    1196,
+    1315
+  ],
+  "dpi": [
+    300,
+    300
+  ],
+  "icc_profile_embedded": true,
+  "has_alpha": true,
+  "transparent_corners": true,
+  "corner_alpha": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "nontransparent_bbox": [
+    113,
+    40,
+    1106,
+    1290
+  ],
+  "removed_pixel_ratio": 0.595862,
+  "remaining_pixel_ratio": 0.404138,
+  "extra_removed_components": [
+    {
+      "area": 5293,
+      "bbox": [
+        438,
+        256,
+        610,
+        316
+      ],
+      "mean_rgb": [
+        245.9,
+        246.0,
+        246.1
+      ],
+      "mean_spread": 1.102
+    },
+    {
+      "area": 5039,
+      "bbox": [
+        610,
+        256,
+        781,
+        311
+      ],
+      "mean_rgb": [
+        246.1,
+        246.1,
+        246.1
+      ],
+      "mean_spread": 1.18
+    }
+  ],
+  "result": {
+    "technical_gate": "PASS_ALPHA_SOURCE_TRIAL",
+    "visual_edge_gate": "NEEDS_MANUAL_REVIEW",
+    "production_gate": "NOT_FINAL_LOW_SOURCE_RESOLUTION_AND_NEEDS_UPSCALE_OR_REBUILD"
+  },
+  "previews": [
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-v2-200.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-v2-black-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-v2-navy-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-v2-white-1000x1100.jpg"
+  ]
+}

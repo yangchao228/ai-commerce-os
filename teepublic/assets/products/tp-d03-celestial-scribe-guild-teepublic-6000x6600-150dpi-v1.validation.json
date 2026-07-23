@@ -1,0 +1,44 @@
+{
+  "file": "teepublic/assets/products/tp-d03-celestial-scribe-guild-teepublic-6000x6600-150dpi-v1.png",
+  "source": "teepublic/assets/products/tp-d03-v3-local-alpha-master-6000x6600-300dpi-v1.png",
+  "source_sha256": "620be031eedbbfd0ab54121bc23adf5b97a0d08c280a9c292be9aa0d9de4d3a3",
+  "sha256": "dc7020f825f1974d35dc9727be94d6e9d20eef86d8b28e1280285bcc119fddac",
+  "method": "metadata_derivative_from_300dpi_master_no_pixel_redraw",
+  "format": "PNG",
+  "mode": "RGBA",
+  "size_px": [
+    6000,
+    6600
+  ],
+  "dpi": [
+    150.01239999999999,
+    150.01239999999999
+  ],
+  "icc_profile_embedded": true,
+  "has_alpha": true,
+  "transparent_corners": true,
+  "corner_alpha": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "nontransparent_bbox": [
+    555,
+    190,
+    5560,
+    6484
+  ],
+  "source_nontransparent_bbox": [
+    555,
+    190,
+    5560,
+    6484
+  ],
+  "result": {
+    "technical_gate": "PASS_TEEPUBLIC_CANDIDATE_TECHNICAL",
+    "source_detail_gate": "PASS_WITH_LOW_SOURCE_RESOLUTION_WARNING",
+    "ai_lettering_gate": "ACCEPTED_FOR_VALIDATION_PERIOD_BY_USER",
+    "production_gate": "BLOCKED_PENDING_TRUE_REVERSE_IMAGE_OFFICIAL_PREVIEW_AND_FINAL_HUMAN_APPROVAL"
+  }
+}

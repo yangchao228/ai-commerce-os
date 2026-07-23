@@ -1,0 +1,61 @@
+{
+  "source": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/tp-d02-celestial-realm-transparent-source-v1.png",
+  "candidate": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/tp-d02-celestial-realm-teepublic-6000x6600-150dpi-v1.png",
+  "source_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      1196,
+      1315
+    ],
+    "has_alpha": true,
+    "dpi": [
+      0,
+      0
+    ],
+    "has_icc_profile": true
+  },
+  "candidate_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      6000,
+      6600
+    ],
+    "has_alpha": true,
+    "dpi": [
+      150.01239999999999,
+      150.01239999999999
+    ],
+    "has_icc_profile": true
+  },
+  "print_width_in": 40.0,
+  "target_dpi": 150,
+  "required_pixel_width": 6000,
+  "candidate_effective_dpi": 150.0,
+  "source_effective_dpi": 29.9,
+  "source_detail_warning": true,
+  "technical_pass": true,
+  "fidelity_pass": true,
+  "metrics": {
+    "source_alpha_bbox_normalized": [
+      0.07441471571906355,
+      0.008365019011406844,
+      0.9247491638795987,
+      0.9923954372623575
+    ],
+    "candidate_alpha_bbox_normalized": [
+      0.0725,
+      0.006666666666666667,
+      0.9266666666666666,
+      0.9937878787878788
+    ],
+    "bbox_max_delta": 0.0019175027870679262,
+    "alpha_roundtrip_mae": 0.3883871459999746,
+    "black_composite_roundtrip_mae": 1.7288316356592104,
+    "white_composite_roundtrip_mae": 1.7399782121223681,
+    "black_composite_ahash_distance": 0,
+    "white_composite_ahash_distance": 0
+  },
+  "status": "PASS_WITH_WARNING"
+}

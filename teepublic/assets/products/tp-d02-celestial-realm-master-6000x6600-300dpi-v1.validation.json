@@ -1,0 +1,67 @@
+{
+  "source": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/tp-d02-celestial-realm-transparent-source-v1.png",
+  "resize_method": "premultiplied-alpha Lanczos identity; no generative redraw",
+  "source_size": [
+    1196,
+    1315
+  ],
+  "canvas_size": [
+    6000,
+    6600
+  ],
+  "artwork_size": [
+    6000,
+    6597
+  ],
+  "artwork_offset": [
+    0,
+    1
+  ],
+  "alpha_bbox": [
+    435,
+    44,
+    5560,
+    6559
+  ],
+  "visible_size": [
+    5125,
+    6515
+  ],
+  "minimum_visible_size": [
+    5000,
+    5500
+  ],
+  "visible_size_pass": true,
+  "transparent_corners": true,
+  "icc_profile": "sRGB",
+  "fidelity_metrics": {
+    "source_alpha_bbox_normalized": [
+      0.07441471571906355,
+      0.008365019011406844,
+      0.9247491638795987,
+      0.9923954372623575
+    ],
+    "candidate_alpha_bbox_normalized": [
+      0.0725,
+      0.006666666666666667,
+      0.9266666666666666,
+      0.9937878787878788
+    ],
+    "bbox_max_delta": 0.0019175027870679262,
+    "alpha_roundtrip_mae": 0.3883871459999746,
+    "black_composite_roundtrip_mae": 1.7288316356592104,
+    "white_composite_roundtrip_mae": 1.7399782121223681,
+    "black_composite_ahash_distance": 0,
+    "white_composite_ahash_distance": 0
+  },
+  "fidelity_pass": true,
+  "source_detail_warning": true,
+  "detail_note": "Identity enlargement preserves geometry and transparency but does not create new source detail.",
+  "output": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/tp-d02-celestial-realm-master-6000x6600-300dpi-v1.png",
+  "dpi": [
+    300,
+    300
+  ],
+  "technical_pass": true,
+  "status": "PASS_WITH_WARNING"
+}

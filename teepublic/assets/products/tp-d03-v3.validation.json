@@ -1,0 +1,162 @@
+{
+  "file": "teepublic/assets/products/tp-d03-v3.png",
+  "sha256": "b320353235eb5f782b62bfba527396c579158de26e4dfd049eb554f126dc7457",
+  "format": "PNG",
+  "mode": "RGB",
+  "size_px": [
+    1196,
+    1315
+  ],
+  "dpi": null,
+  "icc_profile_embedded": false,
+  "has_alpha": false,
+  "corner_rgb_samples": [
+    [
+      237,
+      238,
+      237
+    ],
+    [
+      254,
+      255,
+      254
+    ],
+    [
+      239,
+      239,
+      238
+    ],
+    [
+      251,
+      250,
+      251
+    ],
+    [
+      241,
+      241,
+      240
+    ],
+    [
+      239,
+      239,
+      239
+    ],
+    [
+      240,
+      240,
+      240
+    ],
+    [
+      241,
+      241,
+      241
+    ]
+  ],
+  "top_border_colors": [
+    {
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "count": 11615
+    },
+    {
+      "rgb": [
+        240,
+        240,
+        240
+      ],
+      "count": 8441
+    },
+    {
+      "rgb": [
+        253,
+        253,
+        253
+      ],
+      "count": 4720
+    },
+    {
+      "rgb": [
+        241,
+        241,
+        241
+      ],
+      "count": 3444
+    },
+    {
+      "rgb": [
+        239,
+        239,
+        239
+      ],
+      "count": 2433
+    },
+    {
+      "rgb": [
+        254,
+        253,
+        253
+      ],
+      "count": 1431
+    },
+    {
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "count": 998
+    },
+    {
+      "rgb": [
+        242,
+        242,
+        242
+      ],
+      "count": 937
+    },
+    {
+      "rgb": [
+        241,
+        241,
+        240
+      ],
+      "count": 916
+    },
+    {
+      "rgb": [
+        240,
+        240,
+        239
+      ],
+      "count": 914
+    },
+    {
+      "rgb": [
+        240,
+        241,
+        240
+      ],
+      "count": 844
+    },
+    {
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "count": 778
+    }
+  ],
+  "result": {
+    "visual_direction_gate": "PASS_WITH_NOTES",
+    "technical_gate": "FAIL_NO_ALPHA_BAKED_CHECKERBOARD_LOW_SOURCE_RESOLUTION",
+    "production_gate": "BLOCKED_PENDING_TRANSPARENT_SOURCE_AND_LICENSED_FONT_REBUILD"
+  },
+  "previews": [
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-chatgpt-visual-direction-200.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-chatgpt-visual-direction-1000x1100.jpg"
+  ]
+}

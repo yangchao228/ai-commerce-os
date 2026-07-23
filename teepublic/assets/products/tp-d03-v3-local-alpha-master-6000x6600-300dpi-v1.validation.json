@@ -1,0 +1,55 @@
+{
+  "file": "teepublic/assets/products/tp-d03-v3-local-alpha-master-6000x6600-300dpi-v1.png",
+  "source": "teepublic/assets/products/tp-d03-v3-local-alpha-v2.png",
+  "sha256": "620be031eedbbfd0ab54121bc23adf5b97a0d08c280a9c292be9aa0d9de4d3a3",
+  "method": "lanczos_fit_to_6000x6600_with_conservative_unsharp_mask",
+  "format": "PNG",
+  "mode": "RGBA",
+  "size_px": [
+    6000,
+    6600
+  ],
+  "dpi": [
+    300,
+    300
+  ],
+  "icc_profile_embedded": true,
+  "has_alpha": true,
+  "transparent_corners": true,
+  "corner_alpha": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "nontransparent_bbox": [
+    555,
+    190,
+    5560,
+    6484
+  ],
+  "source_size_px": [
+    1196,
+    1315
+  ],
+  "scaled_subject_size_px": [
+    6000,
+    6597
+  ],
+  "paste_position_px": [
+    0,
+    1
+  ],
+  "scale_factor": 5.016722,
+  "result": {
+    "technical_gate": "PASS_MASTER_TECHNICAL",
+    "source_detail_gate": "PASS_WITH_LOW_SOURCE_RESOLUTION_WARNING",
+    "production_gate": "BLOCKED_PENDING_FONT_LICENSE_OR_FINAL_APPROVAL_AND_REVERSE_IMAGE_CHECK"
+  },
+  "previews": [
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-master-v1-200.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-master-v1-black-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-master-v1-navy-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-master-v1-white-1000x1100.jpg"
+  ]
+}

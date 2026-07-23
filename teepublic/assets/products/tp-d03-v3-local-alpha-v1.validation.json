@@ -1,0 +1,48 @@
+{
+  "file": "teepublic/assets/products/tp-d03-v3-local-alpha-v1.png",
+  "source": "teepublic/assets/products/tp-d03-v3.png",
+  "sha256": "ba5133d3e916df06a84fbc02a35b479fc5a8365d3138683ebcc84b7ae09e7efc",
+  "method": "border_connected_low_saturation_checkerboard_removal",
+  "format": "PNG",
+  "mode": "RGBA",
+  "size_px": [
+    1196,
+    1315
+  ],
+  "dpi": [
+    300,
+    300
+  ],
+  "icc_profile_embedded": true,
+  "has_alpha": true,
+  "transparent_corners": true,
+  "corner_alpha": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "nontransparent_bbox": [
+    113,
+    40,
+    1106,
+    1290
+  ],
+  "removed_pixel_ratio": 0.589293,
+  "remaining_pixel_ratio": 0.410707,
+  "thresholds": {
+    "core_bg": "min_rgb>=232 and channel_spread<=18",
+    "walkable_bg": "min_rgb>=205 and channel_spread<=32",
+    "edge_expansion": "one pass min_rgb>=195 and channel_spread<=42 touching detected background"
+  },
+  "result": {
+    "technical_gate": "PASS_ALPHA_SOURCE_TRIAL",
+    "production_gate": "NOT_FINAL_LOW_SOURCE_RESOLUTION_AND_NEEDS_VISUAL_EDGE_QA"
+  },
+  "previews": [
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-v1-200.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-v1-black-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-v1-navy-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D03-v3-local-alpha-v1-white-1000x1100.jpg"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "sku": "TP-D03",
+  "design": "Celestial Scribe Guild",
+  "date": "2026-07-22",
+  "source_file": "teepublic/assets/products/tp-d03-v3-local-alpha-master-6000x6600-300dpi-v1.png",
+  "source_sha256": "620be031eedbbfd0ab54121bc23adf5b97a0d08c280a9c292be9aa0d9de4d3a3",
+  "source_size_px": [
+    6000,
+    6600
+  ],
+  "source_nontransparent_bbox_px": [
+    555,
+    190,
+    5560,
+    6484
+  ],
+  "mockup_type": "local_simulated_tshirt_preview_not_platform_official",
+  "canvas_px": [
+    1600,
+    2000
+  ],
+  "conservative_chest_print_area_px": [
+    425,
+    495,
+    1175,
+    1495
+  ],
+  "crop_box_px": [
+    435,
+    70,
+    5680,
+    6600
+  ],
+  "placed_artwork_size_px": [
+    750,
+    934
+  ],
+  "placed_artwork_bbox_px": [
+    425,
+    513,
+    1175,
+    1447
+  ],
+  "fit": {
+    "inside_print_area": true,
+    "left_margin_px": 0,
+    "right_margin_px": 0,
+    "top_margin_px": 18,
+    "bottom_margin_px": 48
+  },
+  "checked_shirt_colors": [
+    "black",
+    "navy",
+    "dark-heather",
+    "white"
+  ],
+  "outputs": [
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D03-v3-master-mockup-black-tshirt-1600x2000.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D03-v3-master-mockup-navy-tshirt-1600x2000.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D03-v3-master-mockup-dark-heather-tshirt-1600x2000.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D03-v3-master-mockup-white-tshirt-1600x2000.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D03-v3-master-mockup-placement-diagnostic-1600x2000.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D03-v3-master-mockup-contact-sheet-20260722.png"
+  ],
+  "result": {
+    "local_mockup_gate": "PASS_WITH_LIMITATIONS",
+    "default_color_recommendation": "Black or Navy",
+    "white_color_recommendation": "ALLOW_ONLY_AFTER_OFFICIAL_PREVIEW_RECHECK",
+    "limitations": [
+      "This is a local simulated shirt preview, not a TeePublic official mockup.",
+      "Source detail is still from a 1196x1315 ChatGPT image upscaled to master size.",
+      "AI-generated lettering still lacks a font license record."
+    ]
+  }
+}

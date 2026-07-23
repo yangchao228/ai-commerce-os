@@ -65,11 +65,11 @@
 ## 来源与原创性记录
 
 - 生成工具 / 模型：ChatGPT；具体图像模型待用户补充或从生成记录确认
-- 提示词路径：v1 原始实验提示词 [`../prompts/TP-D02-direction-a-chatgpt-image-prompt-v1.md`](../prompts/TP-D02-direction-a-chatgpt-image-prompt-v1.md)；v2 自检版 [`../prompts/TP-D02-direction-a-chatgpt-image-prompt-v2-self-check.md`](../prompts/TP-D02-direction-a-chatgpt-image-prompt-v2-self-check.md)；当前 v3 TeePublic 优先母版 [`../prompts/TP-D02-direction-a-teepublic-primary-master-v3.md`](../prompts/TP-D02-direction-a-teepublic-primary-master-v3.md)
+- 提示词路径：v1 原始实验提示词 [`../prompts/TP-D02-direction-a-chatgpt-image-prompt-v1.md`](../prompts/TP-D02-direction-a-chatgpt-image-prompt-v1.md)；v2 自检版 [`../prompts/TP-D02-direction-a-chatgpt-image-prompt-v2-self-check.md`](../prompts/TP-D02-direction-a-chatgpt-image-prompt-v2-self-check.md)；v3 TeePublic 优先母版 [`../prompts/TP-D02-direction-a-teepublic-primary-master-v3.md`](../prompts/TP-D02-direction-a-teepublic-primary-master-v3.md)；v5 人工生图版已废弃；当前使用带第一款风格锚点的 [`../prompts/TP-D02-chatgpt-manual-generation-v6-series-anchor.md`](../prompts/TP-D02-chatgpt-manual-generation-v6-series-anchor.md)
 - 参考资料及授权状态：只使用自有品牌视觉和公开趋势证据，不复制竞品构图
 - 初稿路径：[`../../../products/teepublish-02.png`](../../../products/teepublish-02.png)，技术 Gate 未通过，仅作为失败初稿留证，不得作为放大或发布源
-- 人工修改记录：初稿 v1 因烘焙棋盘格、无 Alpha 和细节过载进入返修；见 [`../evidence/qa/TP-D02-chatgpt-v1-qa.md`](../evidence/qa/TP-D02-chatgpt-v1-qa.md)
-- 反向图片搜索结果：Pending；最终画面生成并修改后执行
+- 人工修改记录：初稿 v1 因烘焙棋盘格、无 Alpha 和细节过载进入返修；v6 恢复系列视觉后，由 Codex skills 在不重新生图的前提下完成确定性 Alpha 加工和 identity 放大；见 [`../evidence/qa/TP-D02-codex-skill-alpha-v8-qa.md`](../evidence/qa/TP-D02-codex-skill-alpha-v8-qa.md)
+- 反向图片搜索结果：`PASS_WITH_SIMILARITY_NOTE`；Google Lens 的最强近似为 Displate 上的 `Magical Book with Stars`，但矩形水彩夜景、乐谱书页、植物边框和单向蓝色烟雾与 TP-D02 的透明独立图案、中央金灯、山境和对称门框存在实质差异；详见 [`../evidence/qa/TP-D02-publish-gate-2026-07-21.md`](../evidence/qa/TP-D02-publish-gate-2026-07-21.md)
 - 核心短语 / 商标检索结果：见 `../evidence/ip/2026-07-20-top3-name-risk-screening.md`；第一轮无文字
 - 字体与素材许可证：N/A；第一轮无文字且不使用外部素材包
 
@@ -80,7 +80,7 @@
 - 自动纠错约定：任一视觉项失败时，在同一轮内部调整或重新生成，只返回首个视觉合格版本
 - 透明背景降级：优先原生 Alpha；不支持时只允许纯 `#FF00FF` 单色背景并在图片外报告 `ALPHA_MODE: FALLBACK_MAGENTA`
 - 技术验证边界：ChatGPT 只报告视觉结果；下载后仍由本地检查 Alpha、透明角、ICC、DPI、尺寸和 fidelity
-- 自检结果记录：built-in `image_gen` 洋红底候选 v2 已生成，但因门框分叉、星点数量、背景均匀性和边缘残色未通过；见 [`../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md`](../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md)
+- 自检结果记录：built-in `image_gen` 洋红底候选 v2 已生成，但因门框分叉、星点数量、背景均匀性和边缘残色未通过；见 [`../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md`](../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md)。人工生图 v5 产出的 `02.png` 与第一款系列风格差距过大，原因是提示词过度扁平化和简化；v6 使用第一款作为风格参考后，系列一致性和 200px 主轮廓通过，但标准 `despill` 与 `edge-contract 1` 后仍有残边；见 [`../evidence/qa/TP-D02-chatgpt-manual-v6-qa.md`](../evidence/qa/TP-D02-chatgpt-manual-v6-qa.md)。v7 绿色背景仍不均匀且改变了画布宽度，去绿后主体大面积丢失；见 [`../evidence/qa/TP-D02-chatgpt-background-repair-v7-qa.md`](../evidence/qa/TP-D02-chatgpt-background-repair-v7-qa.md)。2026-07-21 用户决定不重新生图，Codex skills 直接加工 v6，透明边缘、主体保真、母版、TeePublic 文件和四底色预览均通过技术 Gate；见 [`../evidence/qa/TP-D02-codex-skill-alpha-v8-qa.md`](../evidence/qa/TP-D02-codex-skill-alpha-v8-qa.md)。
 
 ## 跨平台复用
 
@@ -92,21 +92,21 @@
 - 非透明主体边界：至少 `5000×5500 px`；主体约占画布 `84%–88%`
 - 半透明与最小细节限制：主体使用不透明色块；禁止大面积半透明辉光、淡出和阴影；避免发丝线和孤立微粒
 - 深色、浅色和 200px 检查：Black、Navy、Dark Heather、White 与 200px 均必须通过
-- 平台派生文件及 SKU / 模板：TeePublic 文件 Pending；Printful、CJ 当前为 N/A，待各自业务流程启用并选择具体 SKU 后建立
+- 平台派生文件及 SKU / 模板：TeePublic 文件 [`../../../products/tp-d02-celestial-realm-teepublic-6000x6600-150dpi-v1.png`](../../../products/tp-d02-celestial-realm-teepublic-6000x6600-150dpi-v1.png) 已通过技术 Gate；Printful、CJ 当前为 N/A，待各自业务流程启用并选择具体 SKU 后建立
 - 规格来源与核验日期：[`../../../../../knowledge/platforms/pod-placement-artwork-cross-platform-spec-2026-07.md`](../../../../../knowledge/platforms/pod-placement-artwork-cross-platform-spec-2026-07.md)，2026-07-20
 
 ## 发布前检查
 
-- [ ] 200×200 缩略图中主体清楚
-- [ ] 深色和浅色商品上均已检查
-- [ ] 没有错误文字、伪文字或随机生成符号
-- [ ] 没有明显模仿现有 IP 或在世艺术家的专属风格
-- [ ] 源文件、生成记录、人工修改和最终文件可追溯
+- [x] 200×200 缩略图中主体清楚
+- [x] 深色和浅色商品上均已检查
+- [x] 没有错误文字、伪文字或随机生成符号
+- [x] 没有明显模仿现有 IP 或在世艺术家的专属风格
+- [x] 源文件、生成记录、人工修改和最终文件可追溯
 - [ ] 商品尺寸、位置、默认颜色和裁切已检查
 - [ ] 不适配的商品已经关闭
 
-- AI QA：REVISE；v1 与 built-in v2 均为视觉/技术 Reject
+- AI QA：PASS_WITH_WARNING；真实 Alpha、主体保真、母版、TeePublic 文件、四底色和 200px 检查通过；source-detail warning 保留
 - 人工视觉审核：Pending
-- 人工合规审核：Pending
+- 人工合规审核：PASS_WITH_SIMILARITY_NOTE；最终发布决定仍由用户确认
 - 最终发布批准：Pending
-- 证据路径：[`../evidence/qa/TP-D02-chatgpt-v1-qa.md`](../evidence/qa/TP-D02-chatgpt-v1-qa.md)；[`../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md`](../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md)
+- 证据路径：[`../evidence/qa/TP-D02-chatgpt-v1-qa.md`](../evidence/qa/TP-D02-chatgpt-v1-qa.md)；[`../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md`](../evidence/qa/TP-D02-built-in-imagegen-v2-qa.md)；[`../evidence/qa/TP-D02-chatgpt-manual-v6-qa.md`](../evidence/qa/TP-D02-chatgpt-manual-v6-qa.md)；[`../evidence/qa/TP-D02-chatgpt-background-repair-v7-qa.md`](../evidence/qa/TP-D02-chatgpt-background-repair-v7-qa.md)；[`../evidence/qa/TP-D02-codex-skill-alpha-v8-qa.md`](../evidence/qa/TP-D02-codex-skill-alpha-v8-qa.md)

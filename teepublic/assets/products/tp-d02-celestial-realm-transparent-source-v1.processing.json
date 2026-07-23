@@ -1,0 +1,42 @@
+{
+  "source": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/tp-d02-chatgpt-manual-v6.png",
+  "output": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/tp-d02-celestial-realm-transparent-source-v1.png",
+  "operation": "deterministic chroma-to-alpha with high-confidence foreground color propagation",
+  "generative_model_used": false,
+  "key_color": "#F705E3",
+  "transparent_threshold": 20.0,
+  "opaque_threshold": 140.0,
+  "border_components_removed": [
+    {
+      "label": 85,
+      "pixels": 1
+    },
+    {
+      "label": 86,
+      "pixels": 1
+    }
+  ],
+  "source_sha256": "44b6cd75105b17d599249e709ea48ad46344665be67ee8153bd4e77bf577fb1b",
+  "output_sha256": "e054a473ab81a02d64e30bbbe1eae2b714f688578eb5d96028c67c55c675178f",
+  "source_size": [
+    1196,
+    1315
+  ],
+  "output_size": [
+    1196,
+    1315
+  ],
+  "mode": "RGBA",
+  "icc_profile": "sRGB",
+  "alpha_bbox": [
+    89,
+    11,
+    1106,
+    1305
+  ],
+  "transparent_pixels": 861678,
+  "partially_transparent_pixels": 31389,
+  "transparent_corners": true,
+  "visible_pixels_near_key_within_40": 0,
+  "status": "PASS_FOR_UPSCALE"
+}

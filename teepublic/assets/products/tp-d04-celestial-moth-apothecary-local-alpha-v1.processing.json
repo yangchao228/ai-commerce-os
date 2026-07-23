@@ -1,0 +1,42 @@
+{
+  "source": "teepublic/assets/products/tp-d04-celestial-moth-apothecary-flat-magenta-source-v1.png",
+  "output": "teepublic/assets/products/tp-d04-celestial-moth-apothecary-local-alpha-v1.png",
+  "source_sha256": "f7a1999cba511280416fd8eb4256cc1eaa4c8371abef6ffa3febdf62b510b32e",
+  "output_sha256": "48465e26f7d41f977533d7d2ef3e107571d2512840f44a8376e5d6631914edbd",
+  "source_size": [
+    1196,
+    1315
+  ],
+  "source_mode": "RGB",
+  "background_contract": "requested_flat_#FF00FF_but_actual_non_uniform_magenta",
+  "source_border_unique_colors": 263,
+  "background_connected_pixels_removed": 1106286,
+  "background_connected_ratio": 0.7034131515698717,
+  "foreground_bbox": [
+    68,
+    182,
+    1129,
+    1137
+  ],
+  "corner_alpha": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "remaining_magenta_like_opaque_pixels": 1656,
+  "remaining_magenta_like_opaque_ratio": 0.001052939455981281,
+  "dpi": [
+    300,
+    300
+  ],
+  "icc_profile": "sRGB embedded",
+  "previews": [
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D04-local-alpha-v1-black-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D04-local-alpha-v1-navy-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D04-local-alpha-v1-dark-heather-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D04-local-alpha-v1-white-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D04-local-alpha-v1-contact-sheet.jpg"
+  ],
+  "status": "LOCAL_ALPHA_CREATED_WITH_NON_UNIFORM_MAGENTA_WARNING"
+}
