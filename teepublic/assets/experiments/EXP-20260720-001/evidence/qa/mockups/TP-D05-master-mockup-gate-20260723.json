@@ -1,0 +1,75 @@
+{
+  "sku": "TP-D05",
+  "design": "Moonlit Astrolabe Navigator",
+  "date": "2026-07-23",
+  "source_file": "teepublic/assets/products/tp-d05-moonlit-astrolabe-navigator-master-6000x6600-300dpi-v2.png",
+  "source_sha256": "d036421895c8ade4d925d1018cedb2dab47ab7b0e9e4d95c611c06a3bdbf076e",
+  "source_size_px": [
+    6000,
+    6600
+  ],
+  "source_nontransparent_bbox_px": [
+    284,
+    209,
+    5681,
+    6441
+  ],
+  "mockup_type": "local_simulated_tshirt_preview_not_platform_official",
+  "canvas_px": [
+    1600,
+    2000
+  ],
+  "conservative_chest_print_area_px": [
+    425,
+    495,
+    1175,
+    1495
+  ],
+  "crop_box_px": [
+    164,
+    89,
+    5801,
+    6561
+  ],
+  "placed_artwork_size_px": [
+    750,
+    861
+  ],
+  "placed_artwork_bbox_px": [
+    425,
+    564,
+    1175,
+    1425
+  ],
+  "fit": {
+    "inside_print_area": true,
+    "left_margin_px": 0,
+    "right_margin_px": 0,
+    "top_margin_px": 69,
+    "bottom_margin_px": 70
+  },
+  "checked_shirt_colors": [
+    "black",
+    "navy",
+    "dark-heather",
+    "white"
+  ],
+  "outputs": [
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D05-master-mockup-black-tshirt-1600x2000.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D05-master-mockup-navy-tshirt-1600x2000.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D05-master-mockup-dark-heather-tshirt-1600x2000.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D05-master-mockup-white-tshirt-1600x2000.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D05-master-mockup-placement-diagnostic-1600x2000.png",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/mockups/TP-D05-master-mockup-contact-sheet-20260723.png"
+  ],
+  "result": {
+    "local_mockup_gate": "PASS_WITH_LIMITATIONS",
+    "default_color_recommendation": "Black or Navy",
+    "white_color_recommendation": "ALLOW_AFTER_OFFICIAL_PREVIEW_RECHECK",
+    "limitations": [
+      "This is a local simulated shirt preview, not a TeePublic official mockup.",
+      "Source detail is still from a 1196x1315 ChatGPT image upscaled to master size.",
+      "The ChatGPT source used a non-uniform magenta background; local alpha v2 removed all magenta-like pixels by threshold, but official preview still needs checking."
+    ]
+  }
+}

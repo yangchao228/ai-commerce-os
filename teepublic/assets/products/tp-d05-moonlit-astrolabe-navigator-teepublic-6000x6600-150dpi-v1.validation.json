@@ -1,0 +1,61 @@
+{
+  "source": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/tp-d05-moonlit-astrolabe-navigator-local-alpha-v1.png",
+  "candidate": "/Users/yangchao/github/ai-commerce-os/teepublic/assets/products/tp-d05-moonlit-astrolabe-navigator-teepublic-6000x6600-150dpi-v1.png",
+  "kind": "teepublic",
+  "source_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      1196,
+      1315
+    ],
+    "has_alpha": true,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "has_icc_profile": true
+  },
+  "candidate_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      6000,
+      6600
+    ],
+    "has_alpha": true,
+    "dpi": [
+      150.01239999999999,
+      150.01239999999999
+    ],
+    "has_icc_profile": true
+  },
+  "print_width_in": 20.0,
+  "target_dpi": 150,
+  "candidate_effective_dpi": 300.0,
+  "source_effective_dpi": 59.8,
+  "source_detail_warning": true,
+  "technical_pass": true,
+  "fidelity_pass": true,
+  "metrics": {
+    "source_alpha_bbox_normalized": [
+      0.04933110367892977,
+      0.033460076045627375,
+      0.9448160535117057,
+      0.9741444866920153
+    ],
+    "candidate_alpha_bbox_normalized": [
+      0.04733333333333333,
+      0.03166666666666667,
+      0.9468333333333333,
+      0.975909090909091
+    ],
+    "bbox_max_delta": 0.0020172798216275822,
+    "alpha_roundtrip_mae": 0.4427381512519552,
+    "black_composite_roundtrip_mae": 0.9757067283848571,
+    "white_composite_roundtrip_mae": 1.0283375934144656,
+    "black_composite_ahash_distance": 1,
+    "white_composite_ahash_distance": 0
+  },
+  "status": "PASS_WITH_WARNING"
+}

@@ -1,0 +1,45 @@
+{
+  "source": "teepublic/assets/products/tp-d05-moonlit-astrolabe-navigator-flat-magenta-source-v1.png",
+  "output": "teepublic/assets/products/tp-d05-moonlit-astrolabe-navigator-local-alpha-v2.png",
+  "source_sha256": "96f281f64709ea107afdac2a27e8be836809e767a9fdc9a8f350a004559a0074",
+  "output_sha256": "158a7f323bd9367ddc1cf0f0e10792ef638eabc397c3507146b5b06c8e4a9e21",
+  "source_size": [
+    1196,
+    1315
+  ],
+  "source_mode": "RGB",
+  "background_contract": "requested_flat_#FF00FF_but_actual_non_uniform_magenta",
+  "source_border_unique_colors": 185,
+  "exact_ff00ff_pixels": 1,
+  "background_connected_pixels_removed": 915098,
+  "global_magenta_like_pixels_removed": 917325,
+  "total_pixels_transparent_after_v2": 917325,
+  "total_transparent_ratio_after_v2": 0.5832655111461525,
+  "foreground_bbox": [
+    59,
+    44,
+    1130,
+    1281
+  ],
+  "corner_alpha": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "remaining_magenta_like_opaque_pixels": 0,
+  "remaining_magenta_like_opaque_ratio": 0.0,
+  "dpi": [
+    300,
+    300
+  ],
+  "icc_profile": "sRGB embedded",
+  "previews": [
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D05-local-alpha-v2-black-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D05-local-alpha-v2-navy-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D05-local-alpha-v2-dark-heather-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D05-local-alpha-v2-white-1000x1100.jpg",
+    "teepublic/assets/experiments/EXP-20260720-001/evidence/qa/previews/TP-D05-local-alpha-v2-contact-sheet.jpg"
+  ],
+  "status": "LOCAL_ALPHA_V2_CREATED_REMOVED_ALL_MAGENTA_LIKE_PIXELS"
+}
